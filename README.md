@@ -170,7 +170,7 @@ validated for diagnostic or research use.
 ## Project declaration
 
 This project was undertaken independently as an educational
-proof of concept. It is not an official CrypTick laboratory
+proof of concept. It is not an official laboratory
 research output.
 
 All nucleotide sequence data were obtained from publicly
