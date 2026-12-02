@@ -1,0 +1,1299 @@
+LOCUS       PZ222087                 622 bp    DNA     linear   INV 04-APR-2026
+DEFINITION  Ixodes tasmani isolate DOT184-1 cytochrome c oxidase subunit I
+            (COX1) gene, partial cds; mitochondrial.
+ACCESSION   PZ222087
+VERSION     PZ222087.1
+KEYWORDS    .
+SOURCE      mitochondrion Ixodes tasmani (Tasmanian possum tick)
+  ORGANISM  Ixodes tasmani
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Chelicerata; Arachnida;
+            Acari; Parasitiformes; Ixodida; Ixodoidea; Ixodidae; Ixodinae;
+            Ixodes.
+REFERENCE   1  (bases 1 to 622)
+  AUTHORS   Oste,D.J. and Slapeta,J.
+  TITLE     Ticks and fleas of the critically endangered mountain pygmy-possum
+            (Burramys parvus) in Kosciuszko National Park, Australia
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 622)
+  AUTHORS   Oste,D.J. and Slapeta,J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (29-MAR-2026) Sydney School of Veterinary Science,
+            University of Sydney, McMaster Building B14, Sydney, NSW 2006,
+            Australia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..622
+                     /organism="Ixodes tasmani"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /isolate="DOT184-1"
+                     /isolation_source="whole body"
+                     /host="Burramys parvus (mountain pygmy-possum)"
+                     /specimen_voucher="B8988"
+                     /db_xref="taxon:59654"
+                     /dev_stage="larva"
+                     /geo_loc_name="Australia: New South Wales, Kosciusko
+                     National Park"
+                     /lat_lon="36.302306 S 148.390833 E"
+                     /collection_date="18-Nov-2024"
+                     /collected_by="Danielle Oste"
+     gene            <1..>622
+                     /gene="COX1"
+     CDS             <1..>622
+                     /gene="COX1"
+                     /codon_start=2
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="YDQ31443.1"
+                     /translation="TMYLILGSWATMVGMSMSILIRTEMGQPGSLIGNDQIYNVIVTA
+                     HAFIMIFFMVMPVMIGGFGNWLVPLMLGAPDMAFPRMNNLSFWFLPPSIFLLLNSSLV
+                     ESGAGTGWTVYPPLSANISHSGASVDMAIFSLHLAGISSILGAINFITTIINMRSNGM
+                     TLERMPLFVWSVFITAILLLLSLPVLAGAITMLLTDRNFNTSFFDPS"
+ORIGIN      
+        1 aacaatatac ttaattttgg gaagatgagc tactatggta ggaatatcga taagaattct
+       61 tattcgaaca gaaataggac aacctggatc tttaattggc aatgaccaaa tttataatgt
+      121 aattgtaaca gctcacgcat tcattataat tttctttata gtaatacccg taataattgg
+      181 gggatttgga aactgattag ttcctcttat attaggcgcc cctgatatag catttccacg
+      241 aataaataat ttaagatttt gatttcttcc tccttctatt ttccttttat taaattcatc
+      301 attagtagaa agaggagcag ggacaggatg aactgtttac ccccctcttt ctgctaatat
+      361 ttcccattca ggtgcatctg ttgatatagc aattttctct cttcatcttg ctggaatttc
+      421 atcaatttta ggagcaatta attttatcac aaccattatt aatatacgat ctaatggaat
+      481 aactttagaa cgaatacctt tatttgtatg atcagtattt atcacagcca ttctccttct
+      541 tttatcatta cctgttctag ctggtgctat tactatactt ttaactgatc gaaactttaa
+      601 tacatctttt tttgatcctt ca
+//
+
+LOCUS       PZ222086                 658 bp    DNA     linear   INV 04-APR-2026
+DEFINITION  Ixodes tasmani isolate DOT235-1 cytochrome c oxidase subunit I
+            (COX1) gene, partial cds; mitochondrial.
+ACCESSION   PZ222086
+VERSION     PZ222086.1
+KEYWORDS    .
+SOURCE      mitochondrion Ixodes tasmani (Tasmanian possum tick)
+  ORGANISM  Ixodes tasmani
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Chelicerata; Arachnida;
+            Acari; Parasitiformes; Ixodida; Ixodoidea; Ixodidae; Ixodinae;
+            Ixodes.
+REFERENCE   1  (bases 1 to 658)
+  AUTHORS   Oste,D.J. and Slapeta,J.
+  TITLE     Ticks and fleas of the critically endangered mountain pygmy-possum
+            (Burramys parvus) in Kosciuszko National Park, Australia
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 658)
+  AUTHORS   Oste,D.J. and Slapeta,J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (29-MAR-2026) Sydney School of Veterinary Science,
+            University of Sydney, McMaster Building B14, Sydney, NSW 2006,
+            Australia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..658
+                     /organism="Ixodes tasmani"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /isolate="DOT235-1"
+                     /isolation_source="whole body"
+                     /host="Burramys parvus (mountain pygmy-possum)"
+                     /specimen_voucher="B8989"
+                     /db_xref="taxon:59654"
+                     /dev_stage="nymph"
+                     /geo_loc_name="Australia: New South Wales, Kosciusko
+                     National Park"
+                     /lat_lon="36.379250 S 148.393667 E"
+                     /collection_date="24-Nov-2024"
+                     /collected_by="Danielle Oste"
+     gene            <1..>658
+                     /gene="COX1"
+     CDS             <1..>658
+                     /gene="COX1"
+                     /codon_start=2
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="YDQ31442.1"
+                     /translation="TMYLIFGSWATMVGMSMSILIRTELGQPGSLIGNDQIYNVIVTA
+                     HAFIMIFFMVMPVMIGGFGNWLVPLMLGAPDMAFPRMNNLSFWFLPPSIFLLLNSSLV
+                     ESGAGTGWTVYPPLSANISHSGASVDMAIFSLHLAGISSILGAINFITTIINMRSNGM
+                     SLERMPLFVWSVFITAILLLLSLPVLAGAITMLLTDRNFNTSFFDPSGGGDPILYQHL
+                     F"
+ORIGIN      
+        1 aacaatatac ttaatttttg ggagatgagc tactatggta ggaatatcta taagaattct
+       61 tattcgaaca gaattaggac aacctggatc tttaattggc aatgaccaaa tttataatgt
+      121 aattgtaaca gctcacgcat ttattataat tttctttata gtaatacccg taataattgg
+      181 gggatttgga aactgattag ttcctcttat attaggtgcc cctgatatag catttccacg
+      241 aataaataat ttaagatttt gatttcttcc tccttctatt ttccttttat taaattcatc
+      301 gttagtagaa agaggagcag gaacaggatg aactgtttac cctcctcttt ctgctaatat
+      361 ttcccattca ggtgcatctg ttgatatagc aattttctct cttcatcttg ctggaatttc
+      421 atcaatttta ggagcaatta attttatcac aaccattatt aatatacgat ctaatggaat
+      481 atctttagaa cgaatacctt tatttgtatg atcagtattt atcacagcca ttcttcttct
+      541 tttatcatta cctgttctag ctggtgctat tactatactt ttaactgatc gaaactttaa
+      601 tacatctttt tttgaccctt caggtggggg agaccctatt ttatatcaac atctattt
+//
+
+LOCUS       OM791408                 792 bp    DNA     linear   INV 30-SEP-2023
+DEFINITION  Ixodes tasmani isolate WL2 cytochrome c oxidase subunit I (COX1)
+            gene, partial cds; mitochondrial.
+ACCESSION   OM791408
+VERSION     OM791408.1
+KEYWORDS    .
+SOURCE      mitochondrion Ixodes tasmani (Tasmanian possum tick)
+  ORGANISM  Ixodes tasmani
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Chelicerata; Arachnida;
+            Acari; Parasitiformes; Ixodida; Ixodoidea; Ixodidae; Ixodinae;
+            Ixodes.
+REFERENCE   1  (bases 1 to 792)
+  AUTHORS   Egan,S.L., Evans,M. and Oskam,C.L.
+  TITLE     Records of Australian ticks
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 792)
+  AUTHORS   Egan,S.L., Evans,M. and Oskam,C.L.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (20-FEB-2022) College of Science, Health, Engineering and
+            Education, Murdoch University, 90 South Street, Murdoch, Western
+            Australia 6150, Australia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..792
+                     /organism="Ixodes tasmani"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /isolate="WL2"
+                     /host="Phascolarctos cinereus (Koala)"
+                     /db_xref="taxon:59654"
+                     /geo_loc_name="Australia: Queensland"
+                     /lat_lon="26.8 S 152.9666 E"
+                     /collection_date="2017"
+     gene            <1..>792
+                     /gene="COX1"
+     CDS             <1..>792
+                     /gene="COX1"
+                     /codon_start=2
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="ULP34359.1"
+                     /translation="YLIFGSWATMVGMSMSILIRTELGQPGSLIGNDQIYNVIVTAHA
+                     FIMIFFMVMPVMIGGFGNWLVPLMLGAPDMAFPRMNNLSFWFLPPSIFLLLNSSLVES
+                     GVGTGWTVYPPLSANISHSGASVDMAIFSLHLAGISSILGAINFITTIINMRSNGMSL
+                     ERMPLFVWSVFITAILLLLSLPVLAGAITMLLTDRNFNTSFFDPSGGGDPILYQHLFW
+                     FFGHPEVYILILPGFGMISHIICFHTGKKEPFGNLGMIYAMLAIG"
+ORIGIN      
+        1 atacttaatt tttggaagat gagctactat ggtaggaata tctataagaa ttcttattcg
+       61 aacagaatta ggacaacctg gatctttaat tggcaatgac caaatttata atgtaattgt
+      121 aacagctcac gcatttatta taattttctt tatagtaata cctgtaataa ttgggggatt
+      181 tggaaactga ttagttcctc ttatattagg tgcccctgat atagcatttc cacgaataaa
+      241 taatttaaga ttttgatttc ttcccccttc tattttcctt ttattaaatt catcattagt
+      301 agaaagaggg gtaggaacag gatgaactgt ttacccccct ctttctgcta atatttccca
+      361 ttcaggtgca tctgttgata tagcaatttt ctctcttcat cttgctggaa tttcatcaat
+      421 tttaggagca attaatttta tcacaaccat tattaatata cgatctaatg gaatatcttt
+      481 agaacgaata cctttatttg tatgatcagt atttatcaca gccattcttc ttcttttatc
+      541 attacctgtt ttagctggtg ctattactat acttttaact gatcgaaact ttaatacatc
+      601 tttttttgat ccttcaggtg ggggagaccc tattttatat caacatctat tttgattttt
+      661 tggacaccca gaagtatata ttttaattct tccaggattt ggaataattt cacatattat
+      721 ttgtttccac acaggaaaaa aagaaccatt tggaaatcta ggaataattt atgcaatatt
+      781 agctattggt tt
+//
+
+LOCUS       OM791407                 788 bp    DNA     linear   INV 30-SEP-2023
+DEFINITION  Ixodes tasmani isolate WL1 cytochrome c oxidase subunit I (COX1)
+            gene, partial cds; mitochondrial.
+ACCESSION   OM791407
+VERSION     OM791407.1
+KEYWORDS    .
+SOURCE      mitochondrion Ixodes tasmani (Tasmanian possum tick)
+  ORGANISM  Ixodes tasmani
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Chelicerata; Arachnida;
+            Acari; Parasitiformes; Ixodida; Ixodoidea; Ixodidae; Ixodinae;
+            Ixodes.
+REFERENCE   1  (bases 1 to 788)
+  AUTHORS   Egan,S.L., Evans,M. and Oskam,C.L.
+  TITLE     Records of Australian ticks
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 788)
+  AUTHORS   Egan,S.L., Evans,M. and Oskam,C.L.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (20-FEB-2022) College of Science, Health, Engineering and
+            Education, Murdoch University, 90 South Street, Murdoch, Western
+            Australia 6150, Australia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..788
+                     /organism="Ixodes tasmani"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /isolate="WL1"
+                     /host="Pseudocheirus peregrinus (Possum)"
+                     /db_xref="taxon:59654"
+                     /geo_loc_name="Australia: Queensland"
+                     /lat_lon="26.635087 S 152.917384 E"
+                     /collection_date="2016"
+     gene            <1..>788
+                     /gene="COX1"
+     CDS             <1..>788
+                     /gene="COX1"
+                     /codon_start=3
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="ULP34358.1"
+                     /translation="MYLIFGSWATMVGMSMSILIRTELGQPGSLIGNDQIYNVIVTAH
+                     AFIMIFFMVMPVMIGGFGNWLVPLMLGAPDMAFPRMNNLSFWFLPPSIFLLLNSSLVE
+                     SGAGTGWTVYPPLSANISHSGASVDMAIFSLHLAGISSILGAINFITTIINMRSNGMS
+                     LERMPLFVWSVFITAILLLLSLPVLAGAITMLLTDRNFNTSFFDPSGGGDPILYQHLF
+                     WFFGHPEVYILILPGFGMISHIICFHTGKKEPFGNLGMIYAMLA"
+ORIGIN      
+        1 caatatactt aatttttggg agatgagcta ctatggtagg aatatctata agaattctta
+       61 ttcgaacaga attaggacaa cctggatctt taattggcaa tgaccaaatt tataatgtaa
+      121 ttgtaacagc tcacgcattt attataattt tctttatagt aatacccgta ataattgggg
+      181 gatttggaaa ctgattagtt cctcttatat taggtgcccc tgatatagca tttccacgaa
+      241 taaataattt aagattttga tttcttcccc catctatttt ccttttatta aattcatcgt
+      301 tagtagaaag aggagcagga acaggatgaa ctgtttatcc ccctctttct gctaatattt
+      361 cccattcagg tgcatctgtt gatatagcaa ttttctctct tcatcttgcc ggaatttcat
+      421 caattttagg agcaattaat tttatcacaa ccattattaa tatacgatct aatggaatat
+      481 ctttagaacg aataccttta tttgtatgat cagtatttat cacagccatt cttcttcttt
+      541 tatcattacc tgttctagct ggtgctatta ctatactttt aactgatcga aactttaata
+      601 catctttttt tgatccttca ggtgggggag accctatttt atatcaacat ctattttgat
+      661 tttttgggca cccagaagta tatattttaa ttcttccagg atttggaata atttcacata
+      721 ttatttgttt ccacacagga aaaaaagaac catttggaaa tctaggaata atttatgcaa
+      781 tattagct
+//
+
+LOCUS       NC_041086              15227 bp    DNA     circular INV 03-APR-2023
+DEFINITION  Ixodes tasmani isolate B6 mitochondrion, complete genome.
+ACCESSION   NC_041086
+VERSION     NC_041086.1
+DBLINK      BioProject: PRJNA927338
+KEYWORDS    RefSeq.
+SOURCE      mitochondrion Ixodes tasmani (Tasmanian possum tick)
+  ORGANISM  Ixodes tasmani
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Chelicerata; Arachnida;
+            Acari; Parasitiformes; Ixodida; Ixodoidea; Ixodidae; Ixodinae;
+            Ixodes.
+REFERENCE   1  (bases 1 to 15227)
+  AUTHORS   Burnard,D., Shao,R. and Polkinghorne,A.
+  TITLE     Mitochondrial genome analysis reveals intraspecific variation
+            within Australian hard tick species
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 15227)
+  CONSRTM   NCBI Genome Project
+  TITLE     Direct Submission
+  JOURNAL   Submitted (18-MAR-2019) National Center for Biotechnology
+            Information, NIH, Bethesda, MD 20894, USA
+REFERENCE   3  (bases 1 to 15227)
+  AUTHORS   Burnard,D., Shao,R. and Polkinghorne,A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (12-MAR-2018) USC Animal Research Centre, University of
+            the Sunshine Coast, 90 Sippy Downs Drive, Sippy Downs, QLD 4556,
+            Australia
+COMMENT     PROVISIONAL REFSEQ: This record has not yet been subject to final
+            NCBI review. The reference sequence is identical to MH043269.
+            
+            ##Assembly-Data-START##
+            Assembly Method       :: SPAdes v. v3.1.1; Geneious v. v9.1.5
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..15227
+                     /organism="Ixodes tasmani"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /isolate="B6"
+                     /host="Marsupial"
+                     /db_xref="taxon:59654"
+                     /sex="female"
+                     /dev_stage="adult"
+                     /geo_loc_name="Australia"
+     gene            1..64
+                     /locus_tag="E2213_mgt01"
+                     /db_xref="GeneID:39331299"
+     tRNA            1..64
+                     /locus_tag="E2213_mgt01"
+                     /product="tRNA-Met"
+                     /db_xref="GeneID:39331299"
+     gene            66..1034
+                     /gene="ND2"
+                     /locus_tag="E2213_mgp13"
+                     /db_xref="GeneID:39331300"
+     CDS             66..1034
+                     /gene="ND2"
+                     /locus_tag="E2213_mgp13"
+                     /codon_start=1
+                     /transl_table=5
+                     /product="NADH dehydrogenase subunit 2"
+                     /protein_id="YP_009560717.1"
+                     /db_xref="GeneID:39331300"
+                     /translation="MMLMNLILLWIMIMSIIMSFSTNSWFSFWISMEINMMVFIPMMN
+                     TKNYLSCNSMIYYFIIQSMASSMFLFSSIMNYLLNFNFLNNMIIMTILIKLASAPFHS
+                     WFPIISEGLKMNTFFLLSTFQKLIPLQMISIFFNNKITIFIILSALIGSFGGFNQKST
+                     RKILAFSSISHLSWMMTLIMCNQFFWLIYFIIYSFLLYKITNFLKNIKINNINNIHIQ
+                     KFSFFSKFSMFSYFMSLAGLPPFMGFFLKWFSIILMIEKITLILLILISSSLINMYYY
+                     SRIMFPLILNINISNKYMKTSYIKTSNFLFINLIMLIMMTIFMKTL"
+     gene            1034..1102
+                     /locus_tag="E2213_mgt02"
+                     /db_xref="GeneID:39331286"
+     tRNA            1034..1102
+                     /locus_tag="E2213_mgt02"
+                     /product="tRNA-Trp"
+                     /db_xref="GeneID:39331286"
+     gene            complement(1095..1157)
+                     /locus_tag="E2213_mgt03"
+                     /db_xref="GeneID:39331301"
+     tRNA            complement(1095..1157)
+                     /locus_tag="E2213_mgt03"
+                     /product="tRNA-Cys"
+                     /db_xref="GeneID:39331301"
+     gene            complement(1168..1232)
+                     /locus_tag="E2213_mgt04"
+                     /db_xref="GeneID:39331302"
+     tRNA            complement(1168..1232)
+                     /locus_tag="E2213_mgt04"
+                     /product="tRNA-Tyr"
+                     /db_xref="GeneID:39331302"
+     gene            1225..2763
+                     /gene="COX1"
+                     /locus_tag="E2213_mgp12"
+                     /db_xref="GeneID:39331303"
+     CDS             1225..2763
+                     /gene="COX1"
+                     /locus_tag="E2213_mgp12"
+                     /codon_start=1
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="YP_009560718.1"
+                     /db_xref="GeneID:39331303"
+                     /translation="MLPRWLFSTNHKDIGTMYLIFGSWATMVGMSMSILIRTELGQPG
+                     SLIGNDQIYNVIVTAHAFIMIFFMVMPVMIGGFGNWLVPLMLGAPDMAFPRMNNLSFW
+                     FLPPSIFLLLNSSLVESGAGTGWTVYPPLSANISHSGASVDMAIFSLHLAGISSILGA
+                     INFITTIINMRSNGMSLERMPLFVWSVFITAILLLLSLPVLAGAITMLLTDRNFNTSF
+                     FDPSGGGDPILYQHLFWFFGHPEVYILILPGFGMISHIICFHTGKKEPFGNLGMIYAM
+                     LAIGFLGFIVWAHHMFTVGMDVDTRAYFTAATMIIAVPTGIKIFSWLATLHGSNIDNN
+                     PPILWVLGFLFLFTLGGLTGIILSNSSIDIILHDTYYVVAHFHYVLSMGAVFAIMGSI
+                     THWFPLFFGLNMNSIWLKIQFFSMFIGVNLTFFPQHFLGLSGMPRRYSDYPDFFTKWN
+                     VISSLGSMISSLSVIFFIIILWESMISKRILFSSMFSNSSSEWQINFPPSSHTFNQTN
+                     ILIK"
+     gene            2769..3444
+                     /gene="COX2"
+                     /locus_tag="E2213_mgp11"
+                     /db_xref="GeneID:39331287"
+     CDS             2769..3444
+                     /gene="COX2"
+                     /locus_tag="E2213_mgp11"
+                     /note="TAA stop codon is completed by the addition of 3' A
+                     residues to the mRNA"
+                     /codon_start=1
+                     /transl_except=(pos:3444,aa:TERM)
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit II"
+                     /protein_id="YP_009560719.1"
+                     /db_xref="GeneID:39331287"
+                     /translation="MMTWSNIMFSDSNSPIMEQMIFFHDHSMLIIIMITIITLYMIMN
+                     ILSNYFSSRFLMEGQEIETIWTIIPAITLIFIAFPSLRLLYLLDESFSSSITIKVIGH
+                     QWYWSYEYSDFNIDFDSFMIPSTDLKLNNFRLLEVDNRVIIPYNLNIKFMITSADVIH
+                     SWTIPSQGIKMDAVPGRLNQFSSLSNRPGLYFGQCSEICGANHSFMPISLEVTSINNF
+                     IKWLKNF"
+     gene            3445..3512
+                     /locus_tag="E2213_mgt05"
+                     /db_xref="GeneID:39331288"
+     tRNA            3445..3512
+                     /locus_tag="E2213_mgt05"
+                     /product="tRNA-Lys"
+                     /db_xref="GeneID:39331288"
+     gene            3515..3577
+                     /locus_tag="E2213_mgt06"
+                     /db_xref="GeneID:39331304"
+     tRNA            3515..3577
+                     /locus_tag="E2213_mgt06"
+                     /product="tRNA-Asp"
+                     /db_xref="GeneID:39331304"
+     gene            3577..3732
+                     /gene="ATP8"
+                     /locus_tag="E2213_mgp10"
+                     /db_xref="GeneID:39331305"
+     CDS             3577..3732
+                     /gene="ATP8"
+                     /locus_tag="E2213_mgp10"
+                     /codon_start=1
+                     /transl_table=5
+                     /product="ATP synthase F0 subunit 8"
+                     /protein_id="YP_009560720.1"
+                     /db_xref="GeneID:39331305"
+                     /translation="MPQLFPMNWMILLIMFSMIYIIILMIIYFFPMMSPFISPKIKFY
+                     PFFPFKW"
+     gene            3726..4388
+                     /gene="ATP6"
+                     /locus_tag="E2213_mgp09"
+                     /db_xref="GeneID:39331289"
+     CDS             3726..4388
+                     /gene="ATP6"
+                     /locus_tag="E2213_mgp09"
+                     /codon_start=1
+                     /transl_table=5
+                     /product="ATP synthase F0 subunit 6"
+                     /protein_id="YP_009560721.1"
+                     /db_xref="GeneID:39331289"
+                     /translation="MMMNLFSIFDPSTSQMFSMNWISIFNFIIIPSIYWIIPSRIQMI
+                     WKKIFFFIFKEIKTNLSYFNHKFIILFMSLFIMIFLSNLMGLIPFVFTPSSHIIFSMI
+                     LAFPLWFSFMMYGWTMHFNKMMIHLVPMGSPMALSMFMVLIETISNIIRPITLSIRLS
+                     ANMISGHLLIHLLTSIPSNIHFSYLLIFPVIMTLMFLETAVAMIQSYVFITLSSLYLN
+                     EI"
+     gene            4395..5172
+                     /gene="COX3"
+                     /locus_tag="E2213_mgp08"
+                     /db_xref="GeneID:39331290"
+     CDS             4395..5172
+                     /gene="COX3"
+                     /locus_tag="E2213_mgp08"
+                     /note="TAA stop codon is completed by the addition of 3' A
+                     residues to the mRNA"
+                     /codon_start=1
+                     /transl_except=(pos:5172,aa:TERM)
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit III"
+                     /protein_id="YP_009560722.1"
+                     /db_xref="GeneID:39331290"
+                     /translation="MMFHPFHMVDKSPWPFTSCVSSLTFMMSMIMMLHYNFSVMTFMS
+                     LSIIIISMYQWWRDISREASFQGNHTSIVIWGLKLGMILFIISEIFFFISFFWAFFHS
+                     SLSPNIEIGSIWPPCNISPFNPFEIPLLNTTILISSGISISWSHHSLINKNFNETFNS
+                     LLITIILGMIFTILQSWEYFQAQFSISDSIFGATFFLTTGFHGLHVIIGTTFLIVTLT
+                     RIMNNQLSSTHHFGFEAAAWYWHFVDVVWLFLFTFMYWWIF"
+     gene            5173..5232
+                     /locus_tag="E2213_mgt07"
+                     /db_xref="GeneID:39331291"
+     tRNA            5173..5232
+                     /locus_tag="E2213_mgt07"
+                     /product="tRNA-Gly"
+                     /db_xref="GeneID:39331291"
+     gene            5235..5567
+                     /gene="ND3"
+                     /locus_tag="E2213_mgp07"
+                     /db_xref="GeneID:39331306"
+     CDS             5235..5567
+                     /gene="ND3"
+                     /locus_tag="E2213_mgp07"
+                     /codon_start=1
+                     /transl_table=5
+                     /product="NADH dehydrogenase subunit 3"
+                     /protein_id="YP_009560723.1"
+                     /db_xref="GeneID:39331306"
+                     /translation="MKTITIIMIPLLIMTLSIFISKNKFMDKEKLSPFECGFDPLSIS
+                     RMSFSLKFFMIAIIFLIFDIEIILILPFPIILNKNLSLFISVTTIMIIIMMGLMYEWK
+                     KGMLEWMK"
+     gene            5565..5632
+                     /locus_tag="E2213_mgt08"
+                     /db_xref="GeneID:39331292"
+     tRNA            5565..5632
+                     /locus_tag="E2213_mgt08"
+                     /product="tRNA-Ala"
+                     /db_xref="GeneID:39331292"
+     gene            5634..5698
+                     /locus_tag="E2213_mgt09"
+                     /db_xref="GeneID:39331307"
+     tRNA            5634..5698
+                     /locus_tag="E2213_mgt09"
+                     /product="tRNA-Arg"
+                     /db_xref="GeneID:39331307"
+     gene            5700..5762
+                     /locus_tag="E2213_mgt10"
+                     /db_xref="GeneID:39331308"
+     tRNA            5700..5762
+                     /locus_tag="E2213_mgt10"
+                     /product="tRNA-Asn"
+                     /db_xref="GeneID:39331308"
+     gene            5774..5829
+                     /locus_tag="E2213_mgt11"
+                     /db_xref="GeneID:39331309"
+     tRNA            5774..5829
+                     /locus_tag="E2213_mgt11"
+                     /product="tRNA-Ser"
+                     /db_xref="GeneID:39331309"
+     gene            5829..5894
+                     /locus_tag="E2213_mgt12"
+                     /db_xref="GeneID:39331310"
+     tRNA            5829..5894
+                     /locus_tag="E2213_mgt12"
+                     /product="tRNA-Glu"
+                     /db_xref="GeneID:39331310"
+     gene            complement(5893..5956)
+                     /locus_tag="E2213_mgt13"
+                     /db_xref="GeneID:39331311"
+     tRNA            complement(5893..5956)
+                     /locus_tag="E2213_mgt13"
+                     /product="tRNA-Phe"
+                     /db_xref="GeneID:39331311"
+     gene            complement(5960..7606)
+                     /gene="ND5"
+                     /locus_tag="E2213_mgp06"
+                     /db_xref="GeneID:39331312"
+     CDS             complement(5960..7606)
+                     /gene="ND5"
+                     /locus_tag="E2213_mgp06"
+                     /codon_start=1
+                     /transl_table=5
+                     /product="NADH dehydrogenase subunit 5"
+                     /protein_id="YP_009560724.1"
+                     /db_xref="GeneID:39331312"
+                     /translation="MSLSSFVMMFSMYVVYFYKVIVLEYVLVSMMNMEIKFYFLIDWI
+                     SMIFLFIVLFISAMVIFYSDSYMGEDKDKNYFCYMVLLFVFSMIMLIVCPNMLMIIIG
+                     WDGLGLVSYCLVIYYQSNISYNSGMITVMSNRVGDVMILLSLTFMMNFGSFDMLMMDN
+                     VYKICGVFIIMAGMTKSAQIPFSAWLPAAMAAPTPVSSLVHSSTLVTAGIYLLIRMSF
+                     FFKMEIFSDMLFFFSSLTLFMAGVGANLEMDFKKIIAFSTLSQLGMIMMILSLGKMEF
+                     AFFHLIMHAIFKSMLFLCAGLVIHNMNGVQDLRMLGNFFCYSPMICGCMGLASLSLFG
+                     FPFMGGFYSKDLILEFIYMKLDNMIFMMLVVLSTMMTASYCFRMLYYVVFKSIMSSVF
+                     FSVDLSKKMIFPIFFLCLVVVMMGNFMSWLIFSFDDVIVLSFFSKMINLLLIGLVLFL
+                     FFIMYIDKMKGVFMGSMYEFLSSMWFMSFLTSFIFLMSFKKISKMTEYDWMWLEEIGP
+                     SMIYESISKSSVYSQWFQNNYLNSLLLILLSIMMILLILM"
+     gene            complement(7634..7698)
+                     /locus_tag="E2213_mgt14"
+                     /db_xref="GeneID:39331293"
+     tRNA            complement(7634..7698)
+                     /locus_tag="E2213_mgt14"
+                     /product="tRNA-His"
+                     /db_xref="GeneID:39331293"
+     gene            complement(7698..9001)
+                     /gene="ND4"
+                     /locus_tag="E2213_mgp05"
+                     /db_xref="GeneID:39331313"
+     CDS             complement(7698..9001)
+                     /gene="ND4"
+                     /locus_tag="E2213_mgp05"
+                     /note="TAA stop codon is completed by the addition of 3' A
+                     residues to the mRNA"
+                     /codon_start=1
+                     /transl_except=(pos:complement(7698..7699),aa:TERM)
+                     /transl_table=5
+                     /product="NADH dehydrogenase subunit 4"
+                     /protein_id="YP_009560725.1"
+                     /db_xref="GeneID:39331313"
+                     /translation="MYNNYNISISFYDCFIIIFFFFFFFFFFFSLLGDEFNYMSYMLG
+                     GDLMSMCLMMLTIWMIYLMMMASFMNKLFEEKMFMFYLMMMMFFLLMCFYSLSLLMFY
+                     FFFESVLFPIIMIIFNWGNQPERLQAGIYMLMYTLFGSYPLLVIMLIYGDVSLNYIYM
+                     SMEMSMNLMGMVFFLMVLGFLVKVPMFFVHLWLPKAHVEAPISGSMILAAVLLKLGVY
+                     GLYRFNFFFMKELMEMGYMIMVISVVGGMIVGIMCVFQVDIKSLIAYSSVCHMGVVMG
+                     GVITMNFWSSYGSLLLMIGHGLCSSGMFCLANFMYERFFTRSIILMKGVGKFFPNLCL
+                     WWFLFSAINMSAPMSMNLFGEIFLIGSMMKFSMFFMFPLMIISFISAGYSLYLFSYTQ
+                     HGEGCWLFSVKLIGIREYMVMLFHFFPMIIWIMKMELFCYWY"
+     gene            complement(9030..9305)
+                     /gene="ND4L"
+                     /locus_tag="E2213_mgp04"
+                     /db_xref="GeneID:39331294"
+     CDS             complement(9030..9305)
+                     /gene="ND4L"
+                     /locus_tag="E2213_mgp04"
+                     /codon_start=1
+                     /transl_table=5
+                     /product="NADH dehydrogenase subunit 4L"
+                     /protein_id="YP_009560726.1"
+                     /db_xref="GeneID:39331294"
+                     /translation="MMEISFFIYFVGMMTLLVNRNHIMIVLLSFEFMYLGIFLMMILS
+                     IMFINFIKVILYLIMIVCEASLGLSMLVLMNYFYGNDKLLSMVLLKC"
+     gene            9324..9385
+                     /locus_tag="E2213_mgt15"
+                     /db_xref="GeneID:39331295"
+     tRNA            9324..9385
+                     /locus_tag="E2213_mgt15"
+                     /product="tRNA-Thr"
+                     /db_xref="GeneID:39331295"
+     gene            complement(9387..9450)
+                     /locus_tag="E2213_mgt16"
+                     /db_xref="GeneID:39331314"
+     tRNA            complement(9387..9450)
+                     /locus_tag="E2213_mgt16"
+                     /product="tRNA-Pro"
+                     /db_xref="GeneID:39331314"
+     gene            9476..9886
+                     /gene="ND6"
+                     /locus_tag="E2213_mgp03"
+                     /db_xref="GeneID:39331315"
+     CDS             9476..9886
+                     /gene="ND6"
+                     /locus_tag="E2213_mgp03"
+                     /codon_start=1
+                     /transl_table=5
+                     /product="NADH dehydrogenase subunit 6"
+                     /protein_id="YP_009560727.1"
+                     /db_xref="GeneID:39331315"
+                     /translation="MTFFLFNHPMIMLFSIIMTTIFIAIILMKTLKFFYMSLILILLI
+                     LGGMLIIFLYMISLIPNKKMIFKKKIIFLLGISLLMNFSYNNFLTITLNNMFPMFSLP
+                     STNWIIMIIMYLLLTLMIIMMIIMSSKAPMKLYQ"
+     gene            9890..10972
+                     /gene="CYTB"
+                     /locus_tag="E2213_mgp02"
+                     /db_xref="GeneID:39331296"
+     CDS             9890..10972
+                     /gene="CYTB"
+                     /locus_tag="E2213_mgp02"
+                     /codon_start=1
+                     /transl_table=5
+                     /product="cytochrome b"
+                     /protein_id="YP_009560728.1"
+                     /db_xref="GeneID:39331296"
+                     /translation="MKTKKFLNPLINLPTPSNISYMWNMGSLLGMCLMIQIISGLFLA
+                     MNFSSDITTAFNMMSHILRDVNNGWMIRSIHANGASLFFIMIYIHIGRGIYYSSFHFV
+                     KTWFSGIIIIFILMATAFLGYVLPWGQMSFWGATVITNLLTAVPYIGMMMTQWIWGGF
+                     SVDNSTLNRFFSLHFILPFILLFLMMVHIMLIHEKGSSNPLGTNLNMDKIPFHPYFTI
+                     KDLLMVLIILFLFSVIVLLYPYYLTDSENFSMANPLITPPHIQPEWYFLFAYAILRSI
+                     PNKLGGVIALVLSIMIILILPLTMKNKFSSFFLYPLKKILFWMFVNSFFLLTFLGACP
+                     VEMPYIMMSQILTIIYFSFFILIPLV"
+     gene            10972..11038
+                     /locus_tag="E2213_mgt17"
+                     /db_xref="GeneID:39331297"
+     tRNA            10972..11038
+                     /locus_tag="E2213_mgt17"
+                     /product="tRNA-Ser"
+                     /db_xref="GeneID:39331297"
+     gene            complement(11046..11975)
+                     /gene="ND1"
+                     /locus_tag="E2213_mgp01"
+                     /db_xref="GeneID:39331316"
+     CDS             complement(11046..11975)
+                     /gene="ND1"
+                     /locus_tag="E2213_mgp01"
+                     /codon_start=1
+                     /transl_table=5
+                     /product="NADH dehydrogenase subunit 1"
+                     /protein_id="YP_009560729.1"
+                     /db_xref="GeneID:39331316"
+                     /translation="MVNYLSYVFLLVCVLVSVAFFTLLERKILGYVHLRKGPNKVGFL
+                     GIFQPFSDAIKLFSKEMNFMLYINMFMYMFSSILSLLLMMMFWLLYKWKFNQFLFDYG
+                     MVMLLCISSLSVYVILWGGWSSNSKYSLLGAYRGVAQVISYEVSFAMILIGLVMFSES
+                     YSMIQIMGYQDFYQLFFGYFSVFMIWMITCFAETNRSPFDLSEGESELVSGFNIEYGS
+                     WNFAILFMAEYGNMIFFSLISSYLFLGREGIFFCFPLIIMIMFIFIRGTLVRYRYDKL
+                     MMMAWKVILPLSIFVIVINFCLKFLFFYCLCIN"
+     gene            complement(11976..12037)
+                     /locus_tag="E2213_mgt18"
+                     /db_xref="GeneID:39331298"
+     tRNA            complement(11976..12037)
+                     /locus_tag="E2213_mgt18"
+                     /product="tRNA-Leu"
+                     /db_xref="GeneID:39331298"
+     gene            complement(12058..12116)
+                     /locus_tag="E2213_mgt19"
+                     /db_xref="GeneID:39331317"
+     tRNA            complement(12058..12116)
+                     /locus_tag="E2213_mgt19"
+                     /product="tRNA-Leu"
+                     /db_xref="GeneID:39331317"
+     D-loop          12121..12557
+     gene            complement(12560..13786)
+                     /locus_tag="E2213_mgr02"
+                     /db_xref="GeneID:39331318"
+     rRNA            complement(12560..13786)
+                     /locus_tag="E2213_mgr02"
+                     /product="16S ribosomal RNA"
+                     /db_xref="GeneID:39331318"
+     gene            complement(13939..14001)
+                     /locus_tag="E2213_mgt20"
+                     /db_xref="GeneID:39331319"
+     tRNA            complement(13939..14001)
+                     /locus_tag="E2213_mgt20"
+                     /product="tRNA-Val"
+                     /db_xref="GeneID:39331319"
+     gene            complement(14001..14720)
+                     /locus_tag="E2213_mgr01"
+                     /db_xref="GeneID:39331320"
+     rRNA            complement(14001..14720)
+                     /locus_tag="E2213_mgr01"
+                     /product="12S ribosomal RNA"
+                     /db_xref="GeneID:39331320"
+     D-loop          14723..15073
+     gene            15082..15153
+                     /locus_tag="E2213_mgt21"
+                     /db_xref="GeneID:39331321"
+     tRNA            15082..15153
+                     /locus_tag="E2213_mgt21"
+                     /product="tRNA-Ile"
+                     /db_xref="GeneID:39331321"
+     gene            complement(15163..15227)
+                     /locus_tag="E2213_mgt22"
+                     /db_xref="GeneID:39331322"
+     tRNA            complement(15163..15227)
+                     /locus_tag="E2213_mgt22"
+                     /product="tRNA-Gln"
+                     /db_xref="GeneID:39331322"
+ORIGIN      
+        1 ataaagtaag ctaaaatttt aagctagtgg gttcataccc caacaatgaa tttattcctt
+       61 tataaattat actaataaat ttaattcttt tatgaattat aattatatct attattatat
+      121 ctttttcaac taattcttgg ttttcatttt gaatttcaat agaaattaat ataatagtat
+      181 ttattcccat aataaataca aaaaattatt tatcttgtaa tagaataatt tattatttta
+      241 ttattcaatc aatagcatca tcaatatttt tattctcttc cattataaat tatttattaa
+      301 attttaattt tttaaataat ataattatta taactatttt aattaaatta gcatcagccc
+      361 catttcattc ttgatttcct attattagag aaggtttaaa aataaatacc ttttttcttt
+      421 tatcaacttt tcaaaaatta attcctttac aaataatttc tatttttttt aataacaaaa
+      481 ttacaatttt tattatttta tctgcactta ttggctcatt cggagggttt aatcaaaaat
+      541 ctactcgaaa aatcttagct ttttcctcta tttctcattt aagatgaata ataacattaa
+      601 ttatatgtaa tcaatttttc tgattaatct actttattat ttattctttt cttttataca
+      661 aaattactaa ttttcttaaa aatattaaaa ttaataacat taataacatt catatccaaa
+      721 aattttcttt ttttagaaaa ttttctatat tttcatattt tatatcttta gctggtcttc
+      781 ccccttttat aggatttttc ttaaaatgat tttccattat tttaataatt gaaaaaatta
+      841 cactaatttt attaattctt atttcttcct cattaattaa tatatactat tactcacgaa
+      901 tcatatttcc tttaatttta aacattaata tttcaaataa atatataaaa acatcttaca
+      961 ttaaaacatc aaattttctt tttattaatt taattatatt aattataata actattttta
+     1021 taaaaacact ttaaagattt taagttaatt tgataaacta tttgccttca aagcaaaaaa
+     1081 taaaaaagat ttttaaatct tagaaataat tcatctttaa acttgcaatt taatatttta
+     1141 atataaaata taagattaaa aaaaaattag taaaagaatt tacttcatta ataaatttac
+     1201 aatttattgc ttaaaacttc agccatttta ccgcgatgat tattttccac aaaccataaa
+     1261 gacattggaa caatatactt aatttttggg agatgagcta ctatggtagg aatatctata
+     1321 agaattctta ttcgaacaga attaggacaa cctggatctt taattggcaa tgaccaaatt
+     1381 tataatgtaa ttgtaacagc tcacgcattt attataattt tctttatagt aatacccgta
+     1441 ataattgggg gatttggaaa ctgattagtt cctcttatat taggtgcccc tgatatagca
+     1501 tttccacgaa taaataattt aagattttga tttcttcctc cttctatttt ccttttatta
+     1561 aattcatcgt tagtagaaag aggagcagga acaggatgaa ctgtttaccc tcctctttct
+     1621 gctaatattt cccattcagg tgcatctgtt gatatagcaa ttttctctct tcatcttgct
+     1681 ggaatttcat caattttagg agcaattaat tttatcacaa ccattattaa tatacgatct
+     1741 aatggaatat ctttagaacg aataccttta tttgtatgat cagtatttat cacagccatt
+     1801 cttcttcttt tatcattacc tgttctagct ggtgctatta ctatactttt aactgatcga
+     1861 aactttaata catctttttt tgacccttca ggtgggggag accctatttt atatcaacat
+     1921 ctattttgat tttttgggca cccagaagta tatattttaa ttcttccagg atttggaata
+     1981 atttcacata ttatttgttt ccacacagga aaaaaagaac catttggaaa tctaggaata
+     2041 atttatgcaa tattagctat tggttttctt ggttttattg tatgagcaca tcacatattt
+     2101 acagttggaa tagatgtaga tacacgtgca tattttactg cagcaactat aattattgct
+     2161 gttccaacag gaattaaaat ttttagttga ttagcaactc tccatggttc taacattgat
+     2221 aataatcctc caattttatg agttcttgga tttttatttt tatttacttt agggggatta
+     2281 acaggaatta ttttatcaaa ttcctcaatt gatattattt tacatgatac atattatgtg
+     2341 gttgctcatt ttcattatgt tttatcaata ggggctgtat tcgcaattat aggatcaatc
+     2401 acccattgat ttccactatt ctttggatta aatataaact caatttgatt aaaaattcaa
+     2461 ttcttttcaa tatttattgg ggttaattta acttttttcc ctcaacattt tcttgggtta
+     2521 agaggaatac cacgacgata ctcagattat cctgatttct ttactaaatg aaatgttatt
+     2581 tcttccctag gaagaataat ttcctcatta agagtaattt tctttattat tattttatga
+     2641 gaaagaataa tttctaaacg aattttattc tcctctatat tttctaattc ctcatcagaa
+     2701 tgacaaatta atttccctcc ttctagacat acttttaacc aaacaaacat tttaattaaa
+     2761 taaaacaaat gataacttga tcaaatatta tattttctga tagaaattcc cctattatag
+     2821 aacaaataat cttttttcat gaccattcaa tattaattat tattataatt actattatta
+     2881 cactgtatat aattataaat attcttagaa attatttttc ttcccgattt ctaatagaag
+     2941 gtcaagaaat tgaaactatt tgaacaatta ttccagcaat cacattaatt ttcatcgctt
+     3001 ttccatcact acgacttctt tatttattgg acgaatcctt ttcttcttcc attaccatta
+     3061 aagtaattgg gcatcaatga tattgatcat atgaatactc agactttaac attgattttg
+     3121 actcatttat aattccttcc acagatttaa aattaaataa cttccgactt ctagaagttg
+     3181 ataatcgtgt aattattcca tataacttaa acattaaatt tataattaca tcagctgatg
+     3241 taattcactc atgaactatt ccatctcaag gaattaaaat agatgcagtt ccagggcgtc
+     3301 ttaatcaatt ctcttctcta tcaaaccgac caggattata ttttggacaa tgttctgaaa
+     3361 tttgtggagc aaaccataga tttataccta tttctttaga agtaacatca attaataatt
+     3421 ttatcaaatg attaaaaaat ttttcattga atggctgaaa atttaagcaa tggtctctta
+     3481 aaccaaacta tagtaataat tactttcaat gaattaataa tctagttaaa aaataacata
+     3541 agaatgtcaa tcttaaatta ctttaagtgt ttattaatcc ctcaactatt tccaataaat
+     3601 tgaataattt tactaattat attttcaata atttacatta ttattcttat aattatttat
+     3661 tttttcccca taatatcccc ttttatttcc cctaaaatta aattttatcc tttttttcct
+     3721 tttaaatgat aataaattta ttttctattt ttgatcctag aacatcccaa atatttagaa
+     3781 taaattgaat ttctattttc aattttatta ttattccttc tatttactga atcatcccct
+     3841 cccgtattca aataatctga aaaaaaattt tctttttcat ttttaaagaa attaaaacta
+     3901 atttatcata ttttaatcat aaatttatta ttttatttat atctttattt attataatct
+     3961 ttttatcaaa tttaataggt ctaatccctt ttgtttttac cccatctaga cacattattt
+     4021 tttcaataat tctagcattt cctttatgat tttcttttat aatatacggt tgaactatac
+     4081 attttaataa aataataatt cacttagtcc caataggatc tcctatagct ctctctatat
+     4141 ttatagtatt aattgaaaca attagtaata ttatccgtcc tattactctt tctattcgtt
+     4201 tatctgcaaa tataattaga ggacacttat taattcacct ccttacctct attccaagaa
+     4261 acattcattt tagatactta ttaattttcc cagtaatcat aactcttata tttttagaaa
+     4321 cagcagtagc aataatccaa agatatgtat ttattacact cagatcactt tatttaaatg
+     4381 aaatttaaca acaaatgata tttcaccctt ttcatatagt tgataaaaga ccttgaccat
+     4441 ttacaagatg tgtctcttct ttaaccttta taataagaat aatcataata ttacattata
+     4501 atttttccgt tataactttc atatcattat ctattattat tatttccata tatcaatgat
+     4561 gacgtgatat ttcacgtgaa gcttcttttc aaggaaatca tacatctatt gtaatttgag
+     4621 gattaaaact aggcataatt ttatttatta tctcagaaat tttttttttt atttcctttt
+     4681 tttgagcatt ttttcataga agactatctc ctaatattga aattggatca atttgacctc
+     4741 cctgtaatat ttctcctttt aatcctttcg aaattccttt attaaatact acaattttaa
+     4801 tttcttcagg aatttcaatt tcttgatctc accatagact cattaataaa aatttcaatg
+     4861 aaacttttaa ctctctatta atcacaatta ttttaggaat aatctttaca attcttcaaa
+     4921 gatgagaata ctttcaagct caattttcta tttcagatag aatttttgga gccacatttt
+     4981 ttcttactac aggttttcat gggttacatg taattattgg gactactttt ttaattgtta
+     5041 cccttacacg aattataaat aaccaacttt cctcaacaca tcacttcgga tttgaagcag
+     5101 cagcatgata ttgacatttt gtagatgtag tttgattatt tctatttact tttatatatt
+     5161 gatgaatttt ctactatatt agtataaaat aagtacattt aacttccaat taaaaagttt
+     5221 atcttaatat agtaattaaa accattacaa ttattataat ccctttatta atcataacat
+     5281 tatcgatttt tatttcaaaa aataaattta tagataaaga aaaactttct ccttttgagt
+     5341 gtggttttga tcctttatct atttcccgta tatcattctc tttaaaattt tttataattg
+     5401 caattatttt tttaattttt gacattgaaa ttatcttaat tttacctttt ccaattattt
+     5461 taaataaaaa tctttctcta ttcatttcag taactacaat tataattatt attataatag
+     5521 gactaatata tgaatgaaaa aaaggaatac tagaatgaat aaaataaaaa gaaaagtatt
+     5581 taaaaaaaaa taaaatctaa tttgcattta gaaattggta ttcccttttc tataaaataa
+     5641 agcgattatt tgcaatcagt ttcgacctga ttttagaaaa aaaaattttt tctatttttt
+     5701 aatagaagcc aaacttaaga ggctattcac tgttaatgaa taaattgttc ctaacctatt
+     5761 aaaaaaattt ttcaagatta aaacataggc ttctaaccta ataacaatga tttcactcat
+     5821 ttaatctttt ttttatggtg taataaacac ataacatttt cattgttaaa ttgataaaat
+     5881 aatatctaaa aatattctcg aaaattaatt tctttacatt ttcagtgtaa tattttttat
+     5941 aaataaacta caagaacatt tatatcaaaa tcaataaaat tatcataatt cttaataaaa
+     6001 ttaataataa agaatttaaa taattatttt gaaaccattg tctataaact cttcttttag
+     6061 agatcctttc ataaattatt cttggtccaa tttcttctaa tcatattcaa tcatattcag
+     6121 tcatttttct aattttttta aaacttatta aaaaaataaa tcttgttaaa aatcttataa
+     6181 atcatattct tcttaaaaac tcatatatac ttcctataaa aacccctttt attttatcaa
+     6241 tatatataat aaaaaataaa aataacacta aaccaattaa taataaatta attattttag
+     6301 aaaaaaaaga taaaacaatt acatcatcaa aagaaaaaat taaccatctt ataaagtttc
+     6361 ctattattac aaccactaaa cataaaaaaa aaataggaaa aattattttt tttcttaaat
+     6421 ctaccctaaa aaacactctt cttataattc tcttaaaaac cacataatat aatattcgaa
+     6481 aacaataaga tgctgtcatc attgttctta aaacaactaa cattataaaa attatattat
+     6541 ccaatttcat ataaataaat tctaaaatta aatccttaga ataaaaacct cctataaaag
+     6601 gaaatccaaa taatgacaaa ctcgctaatc ccatacaacc acaaattata ggtctataac
+     6661 aaaaaaaatt ccctaatatt cgtaaatctt gaactccatt tatattatga attactaaac
+     6721 cagcacataa aaataatatt gacttaaaaa tagcatgtat aattaaatga aaaaaagcaa
+     6781 attctatttt tcctaaagat aaaattatta taattattcc taactgtctt aaagttgaaa
+     6841 atgcaataat ttttttaaaa tctatttcta aatttgcacc tacaccagct ataaacaaag
+     6901 tcagtgaaga aaaaaaaaat agtatgtcag aaaaaatttc cattttaaaa aaaaatctta
+     6961 ttcgaattaa taaataaata ccagcagtaa ctaaagtaga agaatgaact aaagaagaaa
+     7021 caggagtagg ggcagctata gctgctggga gtcatgctga aaatggaatt tgtgctcttt
+     7081 tagttatccc agctataata ataaataccc cacaaatttt atatacatta tccatcatca
+     7141 atatatcaaa actcccaaaa ttcattataa aagttaaaga taataaaatt attacatctc
+     7201 caactcgatt acttataact gtaattatac cagaattata ggaaatattt ctttggtaat
+     7261 aaattactaa acaataagaa actaatccta acccatctca tccaataata attattaaca
+     7321 tatttggaca tacaattaac ataattattg aaaaaacaaa taataaaact atataacaaa
+     7381 aataattttt atctttatct tcccctatat aactatctct gtaaaaaata actatcgcag
+     7441 aaataaataa tacaataaat aaaaaaatta ttctaattca atcaattaaa aaataaaact
+     7501 taatttctat atttatcatt gatactaaaa catattctaa tacaattacc ttataaaaat
+     7561 aaaccacata tatagaaaat attataacaa atcttcttaa tctcattaaa aataaacctc
+     7621 attttataaa aattacctaa tgaataaatc atctataaat ccacaattta ttattttata
+     7681 catttaaact aattaagtaa taccaataac aaaataactc tatcttcata attcaaataa
+     7741 ttattggaaa aaaatgaaat aatataacta tatattctcg aatcccaatt aatttcacgg
+     7801 aaaataatca acatccttcc ccgtgttgtg tataactaaa taaatataat ctataaccag
+     7861 ctctaataaa agaaataatt attaaaggaa atataaaaaa tattctaaac tttatcattc
+     7921 taccaattaa aaaaatttcc ccaaataaat ttattcttat tggtgctgat atattaatag
+     7981 ccgaaaataa aaatcatcat aaacataagt taggaaaaaa tttccctacc ccttttatta
+     8041 aaataattct tcgagtaaaa aatcgttcat atataaaatt cgctaaacaa aatattcccg
+     8101 aagaacataa accatgccca atcattaata acaatcttcc ataagacctt caaaaattta
+     8161 ttgtaattac accccctatt acaactccca tatgacaaac agaagaataa gcaattaatg
+     8221 atttaatatc aacttgaaat acacatataa ttcccacaat tattccccct actactgaaa
+     8281 ttactataat tatatagccc atttccatta attccttcat aaaaaaaaaa ttaaatcggt
+     8341 ataacccata tacccctaat tttaacaaaa cagcagctaa aatcattgaa ccagaaatgg
+     8401 gagcttctac atgagcttta ggtaatcata aatgaacaaa aaatatagga acttttacta
+     8461 aaaatcctaa aactattaaa aaaaacacta ttcctattaa atttattctt atttctatac
+     8521 ttatgtaaat ataatttaaa gaaacatccc cataaattaa tataataact aataaaggat
+     8581 aagaaccaaa taaagtatat attaatatat aaattccagc ttgtaaacgt tcaggttggt
+     8641 taccccaatt aaaaataatt ataataatag gaaataaaac tctttcaaaa aaaaaataaa
+     8701 atattaataa tcttaaagaa taaaaacaca ttaataaaaa aaatattatt atcattaaat
+     8761 aaaatataaa tattttttcc tcaaataatt tatttataaa acttgccatc attatcaaat
+     8821 aaattattca aatagttaat atcattaaac acattcttat taaatccccc cccaatatat
+     8881 atcttatata attaaactca tcacctaata aactaaaaaa aaaaaaaaaa aaaaaaaaaa
+     8941 aaaaaaaaat aataataaaa caatcataaa atctaatcct gatattataa ttattataca
+     9001 taaaattaat attgaaacta ctattactat taacatttta gtaaaactat tcttaaaagt
+     9061 ttatcatttc cataaaaata atttattaag accaacattc ttaatcctaa tcttgcttca
+     9121 caaacaatta taattaaata taaaatcacc ttgataaaat taataaacat aattgacaaa
+     9181 attattatta agaaaatacc taaatatata aattcgaatc tcaataaaac aatcataata
+     9241 tgattccgat taacaagtaa agttattatc cccacaaaat aaataaaaaa agaaatttct
+     9301 atcatttggt taaaaaaatt aatgttataa taatttaata taaaatattg gttttgtaaa
+     9361 ccaaatttga gcatatctta taacttcaga aaagattttc tccataaata tccaaaattt
+     9421 atatactaaa attatatact attttctgaa attttttttt tttaatttaa tagtaattac
+     9481 atttttttta tttaatcatc ctataattat attattttct attatcataa caacaatttt
+     9541 tattgcaatt attttaataa aaacattaaa atttttttat atatcattaa ttttaattct
+     9601 attaatctta gggggtatac taattatttt tctgtatata attagattaa ttcctaacaa
+     9661 gaaaataatt ttcaaaaaaa aaattatttt cttgttagga attagattat taataaactt
+     9721 ttcttacaat aattttttaa caattacttt aaataatata tttcccatat tttccctacc
+     9781 atcaacaaac tgaattatca taattattat atatcttcta ctcactttaa taattattat
+     9841 aataattatt atatcttcaa aagctccaat aaaactatac caataactaa tgaaaaccaa
+     9901 aaaatttctt aacccactaa ttaatcttcc cacaccatca aacatttcat atatatgaaa
+     9961 tataggatct cttttaggaa tatgcttaat aatccaaatt atttcaggat tatttctagc
+    10021 aataaatttc tctagtgaca ttacaacagc atttaacata atatctcata tcttacgaga
+    10081 tgtaaataat ggttgaataa ttcgatctat tcacgcaaat ggggcttctc ttttttttat
+    10141 tataatttat attcatattg gtcgaggaat ttattactca tctttccatt ttgtcaaaac
+    10201 atgattttca ggaattatta ttatttttat tctcatagca accgcctttt taggatacgt
+    10261 tttaccttga ggacaaatat ctttctgagg agcaactgtt atcactaatc ttcttacagc
+    10321 agttccttat attggaataa taataacaca atgaatttga ggaggttttt cagttgataa
+    10381 tagaactctt aatcgatttt tttcattaca ctttattctt ccatttattt tattattttt
+    10441 aataatagtt catattatat taattcatga aaaaggatcc tctaaccctt taggaaccaa
+    10501 tcttaatata gataaaattc cattccatcc atattttaca attaaagact tactaatagt
+    10561 attaattatt ttatttctgt tttctgtaat cgtattatta tatccatatt atctaacaga
+    10621 ttcagaaaac ttttctatag caaatccttt gattactccc cctcatattc aacctgaatg
+    10681 atattttctt tttgcttatg caattttacg ttcaatccct aacaaattag ggggagtaat
+    10741 tgcactagtt ctatcgatta taattatttt aattcttcct ttaacaataa aaaataaatt
+    10801 ttcttccttt ttcttatatc cattaaaaaa aatccttttt tgaatatttg ttaattcttt
+    10861 ttttttatta acatttctag gagcatgccc agtagaaata ccttatatta taataagaca
+    10921 aattctcaca attatttact tttctttctt tatcttaatt cctttagtat aagattattt
+    10981 aactattata taagtatata ttttgaaaat ataaaaaaga attattttct aataatctaa
+    11041 tttctttaat tgatacaaag acaatagaaa aataaaaatt ttaagcaaaa attaataaca
+    11101 atcacaaaaa ttcttaatgg caaaattact tttcacgcta ttattattaa tttatcatat
+    11161 cgataacgaa ctaaagttcc ccgaataaaa ataaatataa ttataataat taaaggaaaa
+    11221 caaaaaaaaa ttccctcacg tcctaaaaat aaataagatg aaatcaatct aaaaaaaatc
+    11281 atatttccat actcagccat aaataaaata gcaaaatttc atgaaccata ttcaatattg
+    11341 aatcctgaaa ccaactcaga ttcaccttct gataaatcga aaggtgaacg gttggtttca
+    11401 gcaaaacaag taattattca aattataaaa acagaaaaat aaccaaaaaa taattgataa
+    11461 aaatcttgat aacctatgat ttgaattatt ctataacttt ctctaaatat tactaagcca
+    11521 attaaaatta ttgcaaatct aacttcataa gaaataacct gagcaacccc ccgatatgcc
+    11581 cccaataaag aatattttga attagaagat catcctcctc ataaaattac ataaactctt
+    11641 aatcttgaaa tacataataa tattactata ccataatcaa aaagaaattg attaaatttc
+    11701 catttataca ataaccaaaa tattattatt aacaataaag ataaaataga agaaaatata
+    11761 tatataaaca tattaatata taatataaaa ttcatttctt ttctaaaaag tttaatcgca
+    11821 tctctaaagg gttgaaaaat ccctagaaat cctactttat taggaccctt tcgtaaatgg
+    11881 acataaccta aaatttttcg ctccaataaa gtaaagaaag caactcttac taatacacaa
+    11941 actaataaaa atacatatct caaataattt accactatta aagggataac cataaaggaa
+    12001 gcttaaattc ctagcattaa ttttctgcca ctttaattat atattcttaa aaaaatatac
+    12061 taattgaact tcatcttcaa attctaaaat tgatacatta tttatgctaa attagtacaa
+    12121 tatatatata tatatatata tatatatata ttcatatacc ttttatttct ttattttttt
+    12181 atttcataaa gaaataaaag gtatgctaat ataaactcat tcccattgct tatctagagt
+    12241 tatgtaattg aagataatta aaaacttata ttttccgtag aaggaaaatt tgctatattc
+    12301 agggatatta atgtgaagcc acattgttta ctttaaaagt ttttcgaaaa tttcacttat
+    12361 atatgaaacc atgtcttaaa ttaaactctt gacagtatac ttagtttaga aaattaaatg
+    12421 agatttgtag tatgtgcccc ttattttttt agaaatgtaa tcatatttgg atagcacata
+    12481 ttgataaaat tgattgcgac ctcgatgttg gattaggatt ctttcttata tgaagaagta
+    12541 aagaaaagaa gtttgttcaa cttttaaatt cctacatgat ctgagttcag accggcgaga
+    12601 gccaggttgg tttctatctt tagtttaaat ttctttaatt gaaacaatta aaataataaa
+    12661 tttgctgcta aatttttttt tataattatt atactttaat attcctttcg tactaattaa
+    12721 agaaatttaa actaaagata gaaaccaacc tggctctcgc cggtctgaac tcagatcatg
+    12781 taggaattta aaagttgaac aaacttcttt tctttacttc ttcatataag aaagaatcct
+    12841 aatccaacat cgaggtcgca atcaatttta tcaatatgtg ctatccaaaa ttataacgct
+    12901 gttatcccta gagtattttt atcaaattat cattaataaa tggatcaatt ttttttaaaa
+    12961 aaaaagattt ttattctttt ctaatcaccc caattaaatt ttcccaataa aaaaattttt
+    13021 ttttattggg aaaatagaaa aattcatagg gtcttcttgt cccttaattt tattttagct
+    13081 tttacacaaa aaaattaatt tccaattatt aataaaaaga cagtcgtaaa ttgtgaaacc
+    13141 attctcttag cactcattaa aagtcttatt tcaatacctt cgtatagtca aaataccaca
+    13201 gcaatttaat aaaatcattg agcagatcat acactttata aagtcaaagt gaaatgtttt
+    13261 tgataaacag tcaacttaca taaaaaaatc actaaaatta ttttgctgaa ttccttttta
+    13321 ttatttaaat ttttttattt aaatatttaa ttaccaattt ttttttcttt tcttatactt
+    13381 atatactcat atttatttat atttcaaatt aaatatatta ttaaataata tttaattaat
+    13441 aattttattt tttaagaaaa ttttttttaa atatttttat aaaaaaatat agacaacttt
+    13501 attcctttca tatagatagt aatttctata ttaatttaaa ttaataaatc aagctaatcc
+    13561 ctaatttaat cttctatata atcttcttca aaaaaaaatt tttttataga aaaacattta
+    13621 gtttttttat ttataaccag atataataac ttttgaaaaa aatttcattt ctatttaaaa
+    13681 cttatatgta attttatata acaaattata tattatttta aataactcaa caattatttc
+    13741 gggaaaaata aatatttaat tttttttaaa taacccttat gcaaaaggta ctaaaatgaa
+    13801 atactttttt aattttaaaa ttatttcaaa tttttcattt tttccttctc agtacaaaat
+    13861 tttttaattt aaatttcttt aatcaatatt ttaaaaaaat tcttttttta aaaaaacaaa
+    13921 ataaaattta ttttaaaatt aaaatggtct aaaagactat ttttcattgt aaatgaaata
+    13981 tcattcatga tttcatctta aaaaacactt tccagtattt ttactttgtt acgacttatc
+    14041 ccaaatagag agcgacgggc gatatgtaca tattttagag cttttttcag tcaattataa
+    14101 tatcactaac ttacttttaa atcctataaa ttttatttca tatatataat attaataaaa
+    14161 atcaatgtaa ttcacttcat tcataacttt atgctgcacc ttgacttaac tttttatttt
+    14221 ttttacaaaa aaaattccaa taattaatta ttcaatatta ttttttatag tggtatacaa
+    14281 actggcataa caaaattaag taagatcaag gcgttttatc cattaaagag caaattcctc
+    14341 taaaaagctt aaaataccgc caaaattttt tgatttcata aattttagtt actaacatat
+    14401 tatagcttaa aataataggg tatctaatcc tagtttataa ataaatttca aaaaatcaat
+    14461 ttttttatta taaaatttgc taatttcacc taatcaaatt tttaaaacat taaaaaaaat
+    14521 ttttttttta aaaaaaaaga aaaaaaaatt gatttacttg tataaccgcg gcggctggca
+    14581 caagtttcgc catatcttaa ttaacttctt tattcaattt ttgaacataa aaattttttc
+    14641 ttctatttta gtaaaatttt ataaaattat aaatataaag aaaattaaaa actatttttt
+    14701 tgaaaaccat actttaattc cattatacct tttatttctt tattttttta tttcataaag
+    14761 aaataaaagg tatgctaata taaactcatt tccattgctt atctagagtt atgtaattga
+    14821 agataattaa aaacttatat tttccgtaga aggaaaattt gctatattca gggatattaa
+    14881 tgtgaagcca cattgtctac tttaaaagtt tttcgaaaat ttcacttata tatgaaacca
+    14941 tgtcttaaat taaactcttg acagtatact tagtttagaa aattaaatga gatttgtagt
+    15001 atgtgcccct tattttaaaa agatgtaatc atatttaaat ttaacaaaaa aacctttttt
+    15061 tttaaaaaat agtaattttt taataaaatg cctgattttt aaaaaggatt atcttgatag
+    15121 gataaattat gtgtattttc tacactttta ttaaaaaatt attagttcta ataaaattaa
+    15181 ttatttccca taaaatcaaa atttatcgtg cttttacacc aaaaact
+//
+
+LOCUS       OM840134                 759 bp    DNA     linear   INV 30-MAR-2023
+DEFINITION  Ixodes tasmani isolate TD15 cytochrome c oxidase subunit I (COX1)
+            gene, partial cds; mitochondrial.
+ACCESSION   OM840134
+VERSION     OM840134.1
+KEYWORDS    .
+SOURCE      mitochondrion Ixodes tasmani (Tasmanian possum tick)
+  ORGANISM  Ixodes tasmani
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Chelicerata; Arachnida;
+            Acari; Parasitiformes; Ixodida; Ixodoidea; Ixodidae; Ixodinae;
+            Ixodes.
+REFERENCE   1  (bases 1 to 759)
+  AUTHORS   Egan,S.L., Evans,M. and Oskam,C.L.
+  TITLE     Records of Australian ticks
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 759)
+  AUTHORS   Egan,S.L., Evans,M. and Oskam,C.L.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (26-FEB-2022) College of Science, Health, Engineering and
+            Education, Murdoch University, 90 South Street, Murdoch, Western
+            Australia 6150, Australia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..759
+                     /organism="Ixodes tasmani"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /isolate="TD15"
+                     /host="Sarcophilus harrisii (Tasmanian devil)"
+                     /db_xref="taxon:59654"
+                     /dev_stage="Female"
+                     /geo_loc_name="Australia: Tasmania"
+                     /note="PI2115"
+     gene            <1..>759
+                     /gene="COX1"
+     CDS             <1..>759
+                     /gene="COX1"
+                     /codon_start=2
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="ULU82706.1"
+                     /translation="DIGTMYLIFGSWATMVGMSMSILIRTELGQPGSLIGNDQIYNVI
+                     VTAHAFIMIFFMVMPVMIGGFGNWLIPLMLGAPDMAFPRMNNLSFWFLPPSIFLLLNS
+                     SLVESGAGTGWTVYPPLSANISHSGASVDMAIFSLHLAGISSILGAINFITTIINMRS
+                     NGMSLERMPLFVWSVFITAILLLLSLPVLAGAITMLLTDRNFNTSFFDPSGGGDPILY
+                     QHLFWFFGHPEVYILILPGFGMISHIICFHTGKK"
+ORIGIN      
+        1 agacattgga acaatatact taatttttgg gagatgagcc actatagtag gtatatcaat
+       61 aagaattctt attcgaactg agctaggaca accaggatct ttaattggaa atgaccaaat
+      121 ttataatgta attgtaacag cacatgcatt tattataatt ttttttatag taatacctgt
+      181 aataattgga ggatttggaa attgattaat tcctcttata ttaggagctc ctgacatagc
+      241 atttccacga ataaataatt taagattttg atttcttccc ccctctattt tccttttact
+      301 aaattcttct ttagtagaaa gcggtgcagg aacaggatga actgtttatc ctccactttc
+      361 tgcaaatatt tctcattctg gtgcttctgt agatatagca attttctctt tacatcttgc
+      421 tggtatttct tctattttag gtgcaattaa tttcattaca acaattatta atatacgatc
+      481 aaatggtata tctttagaac gaataccttt atttgtttgg tcagtattta tcacagcaat
+      541 tctacttctt ttatccttac ctgttttagc aggtgcaatt actatactat taacagatcg
+      601 aaattttaat acatctttct ttgatccttc agggggagga gaccctattc tatatcaaca
+      661 tttattttga ttttttggcc atccagaagt ttatatttta attcttccag ggtttggaat
+      721 aatttcccat attatttgtt ttcatactgg gaaaaaaga
+//
+
+LOCUS       OM840130                 787 bp    DNA     linear   INV 30-MAR-2023
+DEFINITION  Ixodes tasmani isolate TD10 cytochrome c oxidase subunit I (COX1)
+            gene, partial cds; mitochondrial.
+ACCESSION   OM840130
+VERSION     OM840130.1
+KEYWORDS    .
+SOURCE      mitochondrion Ixodes tasmani (Tasmanian possum tick)
+  ORGANISM  Ixodes tasmani
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Chelicerata; Arachnida;
+            Acari; Parasitiformes; Ixodida; Ixodoidea; Ixodidae; Ixodinae;
+            Ixodes.
+REFERENCE   1  (bases 1 to 787)
+  AUTHORS   Egan,S.L., Evans,M. and Oskam,C.L.
+  TITLE     Records of Australian ticks
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 787)
+  AUTHORS   Egan,S.L., Evans,M. and Oskam,C.L.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (26-FEB-2022) College of Science, Health, Engineering and
+            Education, Murdoch University, 90 South Street, Murdoch, Western
+            Australia 6150, Australia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..787
+                     /organism="Ixodes tasmani"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /isolate="TD10"
+                     /host="Sarcophilus harrisii (Tasmanian devil)"
+                     /db_xref="taxon:59654"
+                     /dev_stage="Female"
+                     /geo_loc_name="Australia: Tasmania"
+                     /note="PI2110"
+     gene            <1..>787
+                     /gene="COX1"
+     CDS             <1..>787
+                     /gene="COX1"
+                     /codon_start=3
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="ULU82702.1"
+                     /translation="DIGTMYLIFGSWATMVGMSMSILIRTELGQPGSLIGNDQIYNVI
+                     VTAHAFIMIFFMVMPVMIGGFGNWLIPLMLGAPDMAFPRMNNLSFWFLPPSIFLLLNS
+                     SLVESGAGTGWTVYPPLSANISHSGASVDMAIFSLHLAGISSILGAINFITTIINMRS
+                     NGMSLERMPLFVWSVFITAILLLLSLPVLAGAITMLLTDRNFNTSFFDPSGGGDPILY
+                     QHLFWFFGHPEVYILILPGFGMISHIICFHTGKKEPFGNLGMI"
+ORIGIN      
+        1 aagacattgg aacaatatac ttaatttttg ggagatgagc cactatagta ggtatatcaa
+       61 taagaattct tattcgaact gagctaggac aaccaggatc tttaattgga aatgaccaaa
+      121 tttataatgt aattgtaaca gcacatgcat ttattataat tttttttata gtaatacctg
+      181 taataattgg aggatttgga aattgattaa ttcctcttat attaggagct cctgacatag
+      241 catttccacg aataaataat ttaagatttt gatttcttcc cccctctatt ttccttttac
+      301 taaattcttc tttagtagaa agcggtgcag gaacaggatg aactgtttat cctccacttt
+      361 ctgcaaatat ttctcattct ggtgcttctg tagatatagc aattttctct ttacatcttg
+      421 ctggtatttc atctatttta ggtgcaatta atttcattac aacaattatt aatatacgat
+      481 caaatggtat atctttagaa cgaatacctt tatttgtttg gtcagtattt atcacagcaa
+      541 ttctacttct tttatcctta cctgttttag caggtgcaat tactatacta ttaacagatc
+      601 gaaattttaa tacatctttc tttgatcctt cagggggagg agaccctatt ctatatcaac
+      661 atttattttg attttttggc catccagaag tttatatttt aattcttcca gggtttggaa
+      721 taatttccca tattatttgt tttcatactg ggaaaaaaga accttttgga aacttgggaa
+      781 taattta
+//
+
+LOCUS       OM840129                 785 bp    DNA     linear   INV 30-MAR-2023
+DEFINITION  Ixodes tasmani isolate TD9 cytochrome c oxidase subunit I (COX1)
+            gene, partial cds; mitochondrial.
+ACCESSION   OM840129
+VERSION     OM840129.1
+KEYWORDS    .
+SOURCE      mitochondrion Ixodes tasmani (Tasmanian possum tick)
+  ORGANISM  Ixodes tasmani
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Chelicerata; Arachnida;
+            Acari; Parasitiformes; Ixodida; Ixodoidea; Ixodidae; Ixodinae;
+            Ixodes.
+REFERENCE   1  (bases 1 to 785)
+  AUTHORS   Egan,S.L., Evans,M. and Oskam,C.L.
+  TITLE     Records of Australian ticks
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 785)
+  AUTHORS   Egan,S.L., Evans,M. and Oskam,C.L.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (26-FEB-2022) College of Science, Health, Engineering and
+            Education, Murdoch University, 90 South Street, Murdoch, Western
+            Australia 6150, Australia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..785
+                     /organism="Ixodes tasmani"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /isolate="TD9"
+                     /host="Sarcophilus harrisii (Tasmanian devil)"
+                     /db_xref="taxon:59654"
+                     /dev_stage="Female"
+                     /geo_loc_name="Australia: Tasmania"
+                     /note="PI2109"
+     gene            <1..>785
+                     /gene="COX1"
+     CDS             <1..>785
+                     /gene="COX1"
+                     /codon_start=3
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="ULU82701.1"
+                     /translation="IGTMYLIFGSWATMVGMSMSILIRTELGQPGSLIGNDQIYNVIV
+                     TAHAFIMIFFMVMPVMIGGFGNWLIPLMLGAPDMAFPRMNNLSFWFLPPSIFLLLNSS
+                     LVESGAGTGWTVYPPLSANISHSGASVDMAIFSLHLAGISSILGAINFITTIINMRSN
+                     GMSLERMPLFVWSVFITAILLLLSLPVLAGAITMLLTDRNFNTSFFDPSGGGDPILYQ
+                     HLFWFFGHPEVYILILPGFGMISHIICFHTGKKEPFGNLGMIY"
+ORIGIN      
+        1 acattggaac aatatactta atttttggga gatgagccac tatagtaggt atatcaataa
+       61 gaattcttat tcgaactgag ctaggacaac caggatcttt aattggaaat gaccaaattt
+      121 ataatgtaat tgtaacagca catgcattta ttataatttt ttttatagta atacctgtaa
+      181 taattggagg atttggaaat tgattaattc ctcttatatt aggagctcct gacatagcat
+      241 ttccacgaat aaataattta agattttgat ttcttccccc ctctattttc cttttactaa
+      301 attcttcttt agtagaaagc ggtgcaggaa caggatgaac tgtttatcct ccactttctg
+      361 caaatatttc tcattctggt gcttctgtag atatagcaat tttctcttta catcttgctg
+      421 gtatttcttc tattttaggt gcaattaatt tcattacaac aattattaat atacgatcaa
+      481 atggtatatc tttagaacga atacctttat ttgtttggtc agtatttatc acagcaattc
+      541 tacttctttt atccttacct gttttagcag gtgcaattac tatactatta acagatcgaa
+      601 attttaatac atctttcttt gatccttcag ggggaggaga ccctattcta tatcaacatt
+      661 tattttgatt ttttggccat ccagaagttt atattttaat tcttccaggg tttggaataa
+      721 tttcccatat tatttgtttt catactggga aaaaagaacc ttttggaaac ttgggaataa
+      781 tttat
+//
+
+LOCUS       OM840128                 784 bp    DNA     linear   INV 30-MAR-2023
+DEFINITION  Ixodes tasmani isolate TD8 cytochrome c oxidase subunit I (COX1)
+            gene, partial cds; mitochondrial.
+ACCESSION   OM840128
+VERSION     OM840128.1
+KEYWORDS    .
+SOURCE      mitochondrion Ixodes tasmani (Tasmanian possum tick)
+  ORGANISM  Ixodes tasmani
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Chelicerata; Arachnida;
+            Acari; Parasitiformes; Ixodida; Ixodoidea; Ixodidae; Ixodinae;
+            Ixodes.
+REFERENCE   1  (bases 1 to 784)
+  AUTHORS   Egan,S.L., Evans,M. and Oskam,C.L.
+  TITLE     Records of Australian ticks
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 784)
+  AUTHORS   Egan,S.L., Evans,M. and Oskam,C.L.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (26-FEB-2022) College of Science, Health, Engineering and
+            Education, Murdoch University, 90 South Street, Murdoch, Western
+            Australia 6150, Australia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..784
+                     /organism="Ixodes tasmani"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /isolate="TD8"
+                     /host="Sarcophilus harrisii (Tasmanian devil)"
+                     /db_xref="taxon:59654"
+                     /dev_stage="Female"
+                     /geo_loc_name="Australia: Tasmania"
+                     /note="PI2108"
+     gene            <1..>784
+                     /gene="COX1"
+     CDS             <1..>784
+                     /gene="COX1"
+                     /codon_start=3
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="ULU82700.1"
+                     /translation="IGTMYLIFGSWATMVGMSMSILIRTELGQPGSLIGNDQIYNVIV
+                     TAHAFIMIFFMVMPVMIGGFGNWLIPLMLGAPDMAFPRMNNLSFWFLPPSIFLLLNSS
+                     LVESGAGTGWTVYPPLSANISHSGASVDMAIFSLHLAGISSILGAINFITTIINMRSN
+                     GMSLERMPLFVWSVFITAILLLLSLPVLAGAITMLLTDRNFNTSFFDPSGGGDPILYQ
+                     HLFWFFGHPEVYILILPGFGMISHIICFHTGKKEPFGNLGMI"
+ORIGIN      
+        1 acattggaac aatatactta atttttggga gatgagccac tatagtaggt atatcaataa
+       61 gaattcttat tcgaactgag ctaggacaac caggatcttt aattggaaat gaccaaattt
+      121 ataatgtaat tgtaacagca catgcattta ttataatttt ttttatagta atacctgtaa
+      181 taattggagg atttggaaat tgattaattc ctctaatatt aggagctcct gacatagcat
+      241 ttccacgaat aaataattta agattttgat ttcttccccc ctctattttc cttttactaa
+      301 attcttcttt agtagaaagc ggtgcaggaa caggatgaac tgtttatcct ccactttctg
+      361 caaatatttc tcattcaggt gcttctgtag atatagcaat tttctcttta catcttgctg
+      421 gtatttcttc tattttaggt gcaattaatt tcattacaac aattattaat atacgatcaa
+      481 atggtatatc tttagaacga atacctttat ttgtttggtc agtatttatc acagcaattc
+      541 tacttctttt atccttacct gttttagcag gtgcaattac tatactatta acagatcgaa
+      601 attttaatac atctttcttt gatccttcag ggggaggaga ccctattcta tatcaacatt
+      661 tattttgatt ttttggccat ccagaagttt atattttaat tcttccaggg tttggaataa
+      721 tttcccatat tatttgtttt catactggga aaaaagaacc ttttggaaac ttgggaataa
+      781 ttat
+//
+
+LOCUS       OM840127                 781 bp    DNA     linear   INV 30-MAR-2023
+DEFINITION  Ixodes tasmani isolate TD7 cytochrome c oxidase subunit I (COX1)
+            gene, partial cds; mitochondrial.
+ACCESSION   OM840127
+VERSION     OM840127.1
+KEYWORDS    .
+SOURCE      mitochondrion Ixodes tasmani (Tasmanian possum tick)
+  ORGANISM  Ixodes tasmani
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Chelicerata; Arachnida;
+            Acari; Parasitiformes; Ixodida; Ixodoidea; Ixodidae; Ixodinae;
+            Ixodes.
+REFERENCE   1  (bases 1 to 781)
+  AUTHORS   Egan,S.L., Evans,M. and Oskam,C.L.
+  TITLE     Records of Australian ticks
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 781)
+  AUTHORS   Egan,S.L., Evans,M. and Oskam,C.L.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (26-FEB-2022) College of Science, Health, Engineering and
+            Education, Murdoch University, 90 South Street, Murdoch, Western
+            Australia 6150, Australia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..781
+                     /organism="Ixodes tasmani"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /isolate="TD7"
+                     /host="Sarcophilus harrisii (Tasmanian devil)"
+                     /db_xref="taxon:59654"
+                     /dev_stage="Female"
+                     /geo_loc_name="Australia: Tasmania"
+                     /note="PI2107"
+     gene            <1..>781
+                     /gene="COX1"
+     CDS             <1..>781
+                     /gene="COX1"
+                     /codon_start=3
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="ULU82699.1"
+                     /translation="IGTMYLIFGSWATMVGMSMSILIRTELGQPGSLIGNDQIYNVIV
+                     TAHAFIMIFFMVMPVMIGGFGNWLIPLMLGAPDMAFPRMNNLSFWFLPPSIFLLLNSS
+                     LVESGAGTGWTVYPPLSANISHSGASVDMAIFSLHLAGISSILGAINFITTIINMRSN
+                     GMSLERMPLFVWSVFITAILLLLSLPVLAGAITMLLTDRNFNTSFFDPSGGGDPILYQ
+                     HLFWFFGHPEVYILILPGFGMISHIICFHTGKKEPFGNLGM"
+ORIGIN      
+        1 acattggaac aatatactta atttttggga gatgagccac tatagtaggt atatcaataa
+       61 gaattcttat tcgaactgag ctaggacaac caggatcttt aattggaaat gaccaaattt
+      121 ataatgtaat tgtaacagca catgcattta ttataatttt ttttatagta atacctgtaa
+      181 taattggagg atttggaaat tgattaattc ctcttatatt aggagctcct gacatagcat
+      241 ttccacgaat aaataattta agattttgat ttcttccccc ctctattttc cttttactaa
+      301 attcttcttt agtagaaagc ggtgcaggaa caggatgaac tgtttatcct ccactttctg
+      361 caaatatttc tcattctggt gcttctgtag atatagcaat tttctcttta catcttgctg
+      421 gtatttcttc tattttaggt gcaattaatt tcattacaac aattattaat atacgatcaa
+      481 atggtatatc tttagaacga atacctttat ttgtttggtc agtatttatc acagcaattc
+      541 tacttctttt atccttacct gttttagcag gtgcaattac tatactatta acagatcgaa
+      601 attttaatac atctttcttt gatccttcag ggggaggaga ccctattcta tatcaacatt
+      661 tattttgatt ttttggccat ccagaagttt atattttaat tcttccaggg tttggaataa
+      721 tttcccatat tatttgtttt catactggga aaaaagaacc ttttggaaac ttgggaataa
+      781 t
+//
+

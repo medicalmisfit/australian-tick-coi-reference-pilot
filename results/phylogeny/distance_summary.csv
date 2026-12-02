@@ -1,0 +1,7 @@
+comparison_type,species_pair,count,min,mean,max,std
+Interspecific,Amblyomma_triguttatum vs Ixodes_holocyclus,30,19.577,19.741,20.106,0.146
+Interspecific,Amblyomma_triguttatum vs Ixodes_tasmani,30,19.224,19.871,21.164,0.495
+Interspecific,Ixodes_holocyclus vs Ixodes_tasmani,100,15.697,16.402,17.284,0.586
+Intraspecific,Amblyomma_triguttatum vs Amblyomma_triguttatum,3,0.0,1.881,2.822,1.629
+Intraspecific,Ixodes_holocyclus vs Ixodes_holocyclus,45,0.0,0.325,0.882,0.199
+Intraspecific,Ixodes_tasmani vs Ixodes_tasmani,45,0.0,5.569,10.053,4.384

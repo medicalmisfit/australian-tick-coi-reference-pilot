@@ -1,0 +1,1152 @@
+LOCUS       PP837377                 709 bp    DNA     linear   INV 29-MAY-2024
+DEFINITION  Ixodes holocyclus isolate TJMQLD cytochrome c oxidase subunit I
+            (COX1) gene, partial cds; mitochondrial.
+ACCESSION   PP837377
+VERSION     PP837377.1
+KEYWORDS    .
+SOURCE      mitochondrion Ixodes holocyclus (paralysis tick)
+  ORGANISM  Ixodes holocyclus
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Chelicerata; Arachnida;
+            Acari; Parasitiformes; Ixodida; Ixodoidea; Ixodidae; Ixodinae;
+            Ixodes.
+REFERENCE   1  (bases 1 to 709)
+  AUTHORS   Kwak,M.L., Chavatte,J.-M., Bin Nazir,N., Abas,N.F.M., Lee,E.Q.H.,
+            Hsu,C.-D., Lee,B.P.Y.H. and Malleret,B.
+  TITLE     Surveillance of tick infestation on human in Singapore
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 709)
+  AUTHORS   Chavatte,J.-M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (24-MAY-2024) National Public Health Laboratory - Malaria
+            Reference Centre & Parasitology Section, National Centre for
+            Infectious Diseases, 16 Jalan Tan Tock Seng, Block G, Level 13,
+            Singapore 308442, Singapore
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..709
+                     /organism="Ixodes holocyclus"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /isolate="TJMQLD"
+                     /isolation_source="National Centre for Infectious
+                     Diseases"
+                     /host="Homo sapiens"
+                     /specimen_voucher="National Public Health Laboratory"
+                     /bio_material="Tick removed from the malleolus"
+                     /db_xref="taxon:65647"
+                     /dev_stage="Larvae"
+                     /geo_loc_name="Singapore"
+                     /collection_date="Jan-2020"
+                     /collected_by="Chavatte J-M"
+                     /identified_by="Chavatte J-M"
+                     /note="Removed from an adult, infested in Southeast
+                     Queensland, Australia;
+                     authority: Neumann, 1899"
+     gene            <1..>709
+                     /gene="COX1"
+     CDS             <1..>709
+                     /gene="COX1"
+                     /codon_start=3
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="XBC37420.1"
+                     /translation="STNHKDIGTMYLIFGSWSTMVGMSMSILIRTELGQPGSLIGNDQ
+                     IYNVIVTAHAFIMIFFMVMPVMIGGFGNWLVPLMLGAPDMAFPRMNNLSFWLLPPSIF
+                     LLLNSSLVESGAGTGWTVYPPLSSNIAHSGASVDMAIFSLHLAGISSILGAINFITTI
+                     INMRSNALTLERMPLFVWSVLITAILLLLSLPVLAGAITMLLTDRNFNTSFFDPSGGG
+                     DPILYQHLFWFFGHPEV"
+ORIGIN      
+        1 ggtcaacaaa tcataaagat attggaacaa tatatttaat ttttggtaga tgatcaacta
+       61 tagtgggtat gtctataaga attttaattc gaacagaatt aggtcaacct ggatcattaa
+      121 ttggaaacga tcaaatttat aatgtaattg ttacagctca tgcttttatt ataatttttt
+      181 ttatagtcat accagtgata attggaggat ttgggaattg attagtacct ttaatgctag
+      241 gagctcccga tatagctttt cctcgaataa ataatttaag attttggtta ttaccaccat
+      301 ctatttttct tcttcttaac tcatccttag ttgagagagg agcaggaaca ggatgaacag
+      361 tatatccccc tctttcttca aatattgctc actctggtgc ctcagtagat atagctattt
+      421 tttctttaca tttagcagga atttcttcta ttttaggagc tatcaatttt attactacta
+      481 ttatcaatat acgatctaat gctttaactt tagagcgaat acctttattc gtttgatcag
+      541 ttctaattac tgcaattcta cttcttcttt ctttgcctgt tctagcaggg gctattacta
+      601 tacttttaac agatcgaaat tttaatactt cattttttga ccctagaggg ggaggagacc
+      661 ccattcttta tcaacatcta ttttgatttt ttggtcaccc tgaagttta
+//
+
+LOCUS       NC_005293              15007 bp    DNA     circular INV 03-APR-2023
+DEFINITION  Ixodes holocyclus mitochondrion, complete genome.
+ACCESSION   NC_005293
+VERSION     NC_005293.1
+DBLINK      Project: 12198
+            BioProject: PRJNA927338
+KEYWORDS    RefSeq.
+SOURCE      mitochondrion Ixodes holocyclus (paralysis tick)
+  ORGANISM  Ixodes holocyclus
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Chelicerata; Arachnida;
+            Acari; Parasitiformes; Ixodida; Ixodoidea; Ixodidae; Ixodinae;
+            Ixodes.
+REFERENCE   1  (bases 1 to 15007)
+  AUTHORS   Shao,R., Aoki,Y., Mitani,H., Tabuchi,N., Barker,S.C. and
+            Fukunaga,M.
+  TITLE     The mitochondrial genomes of soft ticks have an arrangement of
+            genes that has remained unchanged for over 400 million years
+  JOURNAL   Insect Mol. Biol. 13 (3), 219-224 (2004)
+   PUBMED   15157222
+REFERENCE   2  (bases 1 to 15007)
+  CONSRTM   NCBI Genome Project
+  TITLE     Direct Submission
+  JOURNAL   Submitted (10-DEC-2003) National Center for Biotechnology
+            Information, NIH, Bethesda, MD 20894, USA
+REFERENCE   3  (bases 1 to 15007)
+  AUTHORS   Fukunaga,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (11-DEC-2001) Fukuyama University, Faculty of Pharmacy
+            and Pharmaceutical Sciences; Gakuencho 1 Sanzo 985, Fukuyama,
+            Hiroshima 729-0292, Japan
+COMMENT     REVIEWED REFSEQ: This record has been curated by NCBI staff. The
+            reference sequence was derived from AB075955.
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..15007
+                     /organism="Ixodes holocyclus"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /isolate="Bernie 1"
+                     /db_xref="taxon:65647"
+                     /sex="male"
+     tRNA            1..66
+                     /product="tRNA-Met"
+                     /anticodon=(pos:35..37,aa:Met,seq:cat)
+     gene            68..1034
+                     /gene="ND2"
+                     /db_xref="GeneID:2667823"
+     CDS             68..1034
+                     /gene="ND2"
+                     /note="TAA stop codon is completed by the addition of 3' A
+                     residues to the mRNA"
+                     /codon_start=1
+                     /transl_except=(pos:1034,aa:TERM)
+                     /transl_table=5
+                     /product="NADH dehydrogenase subunit 2"
+                     /protein_id="NP_945227.1"
+                     /db_xref="GeneID:2667823"
+                     /translation="MNMLNLILYWILGMSIIMSFSTNSWFSFWISMEINMMVFIPLMN
+                     SKNFLTCNSMINYFIIQSLASSMFLISSILYFIFLNSIFFYIIIFSILIKMASAPFHM
+                     WFPQISENITMKSFFLLSTLQKMIPLQILTNFNNQKIIIFIILSAVIGTLGGFNQTSI
+                     RKILAFSSISHLGWMMTLIMINQYFWIVYFILYTMIIFKIIIHMKINFINSINNIHTK
+                     MMTKQNKFQLFSTFLSLAGLPPFMGFFMKMFSILIIINKIPWILLILIPSSLGNMYFY
+                     TRIMFPMIMSYNSFFKNYNNFSMKSLTFFFLNTLTFIMIFPFVQML"
+     tRNA            1036..1099
+                     /product="tRNA-Trp"
+                     /anticodon=(pos:1065..1067,aa:Trp,seq:tca)
+     tRNA            complement(1093..1153)
+                     /product="tRNA-Cys"
+                     /anticodon=(pos:complement(1121..1123),aa:Cys,seq:gca)
+     tRNA            complement(1163..1224)
+                     /product="tRNA-Tyr"
+                     /anticodon=(pos:complement(1194..1196),aa:Tyr,seq:gta)
+     gene            1218..2759
+                     /gene="COX1"
+                     /db_xref="GeneID:2667831"
+     CDS             1218..2759
+                     /gene="COX1"
+                     /codon_start=1
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="NP_945228.1"
+                     /db_xref="GeneID:2667831"
+                     /translation="MLPRWLFSTNHKDIGTMYLIFGSWSTMVGMSMSILIRTELGQPG
+                     SLIGNDQIYNVIVTAHAFIMIFFMVMPVMIGGFGNWLVPLMLGAPDMAFPRMNNLSFW
+                     LLPPSIFLLLNSSLVESGAGTGWTVYPPLSSNIAHSGASVDMAIFSLHLAGISSILGA
+                     INFITTIINMRSNALTLERMPLFVWSVLITAILLLLSLPVLAGAITMLLTDRNFNTSF
+                     FDPSGGGDPILYQHLFWFFGHPEVYILILPGFGMISHIICFHTGKKEPFGNLGMIYAM
+                     LAIGFLGFIVWAHHMFTVGMDVDTRAYFTAATMIIAVPTGIKIFSWLATLHGSNIEFN
+                     SSVLWTLGFLFLFTLGGLTGIILSNSSLDIILHDTYYVVAHFHYVLSMGAVFAIMGSI
+                     THWFPLFFGLNMNSMWLKIQFYTMFIGVNLTFFPQHFLGLSGMPRRYSDYPDFFTKWN
+                     MISSLGSMISAISVIFFIMILWESIICKRIIMTSQFSNSSQEWQINFPPSEHTFNQNN
+                     ILIKN"
+     gene            2759..3434
+                     /gene="COX2"
+                     /db_xref="GeneID:2667830"
+     CDS             2759..3434
+                     /gene="COX2"
+                     /note="TAA stop codon is completed by the addition of 3' A
+                     residues to the mRNA"
+                     /codon_start=1
+                     /transl_except=(pos:3434,aa:TERM)
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit II"
+                     /protein_id="NP_945229.1"
+                     /db_xref="GeneID:2667830"
+                     /translation="MMTWSNIMFSDSNSPIMEQMIFFHDHSMLIIMMITIVTFYMITN
+                     ILLNSFTSRFLMEGQEIETVWTIIPAITLIFIAFPSLRLLYLLDESFSSSITIKVIGH
+                     QWYWSYEYSDFNIDFDSFMIPSSDMSLNSFRLLEVDNRLVIPFNMNIKYMITSADVIH
+                     SWTVPSQGLKMDAVPGRLNQLSSLSNRPGLFFGQCSEICGANHSFMPITLEVTSINNF
+                     IKWLKNF"
+     tRNA            3435..3501
+                     /product="tRNA-Lys"
+                     /anticodon=(pos:3467..3469,aa:Lys,seq:ctt)
+     tRNA            3503..3562
+                     /product="tRNA-Asp"
+                     /anticodon=(pos:3533..3535,aa:Asp,seq:gtc)
+     gene            3564..3719
+                     /gene="ATP8"
+                     /db_xref="GeneID:2667824"
+     CDS             3564..3719
+                     /gene="ATP8"
+                     /codon_start=1
+                     /transl_table=5
+                     /product="ATP synthase F0 subunit 8"
+                     /protein_id="NP_945230.1"
+                     /db_xref="GeneID:2667824"
+                     /translation="MPQLFPMNWMFMTLTFIFLFIFTFSLTFFFPMFTPKSIFTNKIK
+                     ANKMFKW"
+     gene            3713..4375
+                     /gene="ATP6"
+                     /db_xref="GeneID:2667834"
+     CDS             3713..4375
+                     /gene="ATP6"
+                     /codon_start=1
+                     /transl_table=5
+                     /product="ATP synthase F0 subunit 6"
+                     /protein_id="NP_945231.1"
+                     /db_xref="GeneID:2667834"
+                     /translation="MMTNLFSIFDPSTSSIFSLNWITILSIIIIPSPFWITPSRIQMI
+                     WKMMFKFISIEMKANLSNKTQKFLFLLVSLFSIIMLSNLLGLIPYVFTPSSHIMFSMA
+                     FAFPIWISLMLYGWINHFNKMMIHLVPMGSPGMLTIFMVLIETISNVIRPITLSVRLS
+                     ANMISGHLLIHLLTSIPYNSNQMFMMIMPIIVALMFLESAVALIQSYVFITLVSLYTN
+                     EI"
+     gene            4380..5157
+                     /gene="COX3"
+                     /db_xref="GeneID:2667833"
+     CDS             4380..5157
+                     /gene="COX3"
+                     /note="TAA stop codon is completed by the addition of 3' A
+                     residues to the mRNA"
+                     /codon_start=1
+                     /transl_except=(pos:5157,aa:TERM)
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit III"
+                     /protein_id="NP_945232.1"
+                     /db_xref="GeneID:2667833"
+                     /translation="MMFHPFHMVDKSPWPLTSAITTLTMMISIIQMLHYKFSIMTLFF
+                     LILLLLSMLQWWRDVSREASLQGNHTSNVIWGLKLGMILFIVSEIFFFISFFWAFFHS
+                     MLSPNIELGSIWPPHNIIPFNPFEIPLLNTTILISSGISVSWAHHSLMNNNFNETYKS
+                     LLITILLGILFTMLQMWEYSQAQFSISDSIFGTTFFVTTGFHGLHVIIGTTFLFVTLM
+                     RINKNLLSSTHHFGFEAAAWYWHFVDVVWLFLFTFMYWWIY"
+     tRNA            5158..5217
+                     /product="tRNA-Gly"
+                     /anticodon=(pos:5188..5190,aa:Gly,seq:tcc)
+     gene            5218..5548
+                     /gene="ND3"
+                     /db_xref="GeneID:2667825"
+     CDS             5218..5548
+                     /gene="ND3"
+                     /note="TAA stop codon is completed by the addition of 3' A
+                     residues to the mRNA"
+                     /codon_start=1
+                     /transl_except=(pos:5548,aa:TERM)
+                     /transl_table=5
+                     /product="NADH dehydrogenase subunit 3"
+                     /protein_id="NP_945233.1"
+                     /db_xref="GeneID:2667825"
+                     /translation="MKMMTIFIIPFVIMIISMILSKNKFMDKEKLSPFECGFDPFSIS
+                     RMSFSLKFFMIAIIFLIFDIEIILILPFPFILSKKIIFPITITIIMIIILLGLLYEWN
+                     KGMLEWMK"
+     tRNA            5549..5610
+                     /product="tRNA-Ala"
+                     /anticodon=(pos:5580..5582,aa:Ala,seq:tgc)
+     tRNA            5614..5674
+                     /product="tRNA-Arg"
+                     /anticodon=(pos:5642..5644,aa:Arg,seq:tcg)
+     tRNA            5674..5736
+                     /product="tRNA-Asn"
+                     /anticodon=(pos:5706..5708,aa:Asn,seq:gtt)
+     tRNA            5744..5800
+                     /product="tRNA-Ser"
+                     /anticodon=(pos:5764..5766,aa:Ser,seq:tct)
+                     /codon_recognized="AGN"
+     tRNA            5799..5862
+                     /product="tRNA-Glu"
+                     /anticodon=(pos:5829..5831,aa:Glu,seq:ttc)
+     tRNA            complement(5865..5928)
+                     /product="tRNA-Phe"
+                     /anticodon=(pos:complement(5893..5895),aa:Phe,seq:gaa)
+     gene            complement(5930..7603)
+                     /gene="ND5"
+                     /db_xref="GeneID:2667832"
+     CDS             complement(5930..7603)
+                     /gene="ND5"
+                     /codon_start=1
+                     /transl_table=5
+                     /product="NADH dehydrogenase subunit 5"
+                     /protein_id="NP_945234.1"
+                     /db_xref="GeneID:2667832"
+                     /translation="MFISWGFFLLVMSFLVMYFFLFVIFFNKIFIIEYILYCLLNMEM
+                     KMYFLVDWVSMLFLFVVLFVSSMVIIYSDSYMLGDNNKNYFCLMVLLFVLSMVMLIMC
+                     PNLIMIILGWDGLGLVSYLLVIYYQSKDSYNSGMITVMSNRVGDVAILLALVFLMNFG
+                     CYDMIMYNKMYLFCGVLVIIAGMTKSAQIPFSSWLPAAMAAPTPVSSLVHSSTLVTAG
+                     IYLLIRFNFLFKIGLFSEILFFFSSLTLFMAGVGANLEMDFKKIIAFSTLSQLGLIMM
+                     ILSLGKVEFAFFHLLMHALFKSMLFLCAGLVIHNMSGVQDLRYLGNFFSYSPMICGCM
+                     GLASMSLFGFPFMGGFYSKDLILEYVYMSNENMIYLLLLIVSTGLTVMYCMRMMYYVV
+                     WKGIMMSLYYSVDLDKKMIFPIYMLSLTVILLGNLMSWLIFSYEELVVLSNFSKLLNL
+                     FLIVFMFLIFFILYINKIKGFSMGNIYIFLSSMWFMSFLTSYIFLFSYKKMSKYSEYD
+                     WMWMEEFGPSMLLNFMEKGSTMSQWFQNNYLNSVLLILISYVIIILIMI"
+     tRNA            complement(7604..7665)
+                     /product="tRNA-His"
+                     /anticodon=(pos:complement(7632..7634),aa:His,seq:gtg)
+     gene            complement(7666..8986)
+                     /gene="ND4"
+                     /db_xref="GeneID:2667822"
+     CDS             complement(7666..8986)
+                     /gene="ND4"
+                     /note="TAA stop codon is completed by the addition of 3' A
+                     residues to the mRNA"
+                     /codon_start=1
+                     /transl_except=(pos:complement(7666),aa:TERM)
+                     /transl_table=5
+                     /product="NADH dehydrogenase subunit 4"
+                     /protein_id="NP_945235.1"
+                     /db_xref="GeneID:2667822"
+                     /translation="MLKILMMLLMMICLVMKLTGLDMMVFIMMIFFFFFFSSFMKGWV
+                     FYDSLMLGGDLMSMGLMMLTIWVIYLMMMSSVFDELWNNKMFMMYVSLMLFFLFMCFF
+                     SMNLLSFYFFFESVLFPIIMIIFNWGNQPERLQAGMYMLLYTLFGSYPLLIIMMINGG
+                     FSLHYFYMSIMEYSIGYVFYLMILGFLVKVPMFMLHLWLPKAHVEAPISGSMILAAVL
+                     LKLGIYGLYRFSMMYMEELMKMGGLIVVLSVVGGMLIGIMCLFQVDIKALIAYSSVCH
+                     MGVVLGGSMSMSFWGSYGSLLLMIGHGLCSSGLFCLANFMYERFFTRSVMLLKGIGKI
+                     FPNLSLWWFLMSVANMSAPLSMNLFGEIFLMGSLMKYSFWLMLPLGVISFVSAGYSLY
+                     MYSYTQHGEGWMIFSIKMIEMREYMVMMFHFFPMIVWILKMECFLTWI"
+     gene            complement(8980..9264)
+                     /gene="ND4L"
+                     /db_xref="GeneID:2667820"
+     CDS             complement(8980..9264)
+                     /gene="ND4L"
+                     /codon_start=1
+                     /transl_table=5
+                     /product="NADH dehydrogenase subunit 4L"
+                     /protein_id="NP_945236.1"
+                     /db_xref="GeneID:2667820"
+                     /translation="MKLMMEISFMMYMVGLLVLLVNRSHVMIILLCFEYMYLGIFMLM
+                     VFSLIFFTLTKVILYLIIIVCEASLGLGMLVSMNFYYGNDKLSSMILLKC"
+     tRNA            9273..9334
+                     /product="tRNA-Thr"
+                     /anticodon=(pos:9304..9306,aa:Thr,seq:tgt)
+     tRNA            complement(9335..9394)
+                     /product="tRNA-Pro"
+                     /anticodon=(pos:complement(9361..9363),aa:Pro,seq:tgg)
+     gene            9397..9834
+                     /gene="ND6"
+                     /db_xref="GeneID:2667826"
+     CDS             9397..9834
+                     /gene="ND6"
+                     /codon_start=1
+                     /transl_table=5
+                     /product="NADH dehydrogenase subunit 6"
+                     /protein_id="NP_945237.1"
+                     /db_xref="GeneID:2667826"
+                     /translation="MLLCLNILIMSFFLFNHPMTMLILIISTTIMISILSMKFLKMMW
+                     LSLILILLILGGMLILFLYLISLIPNKKMIFKKKMLLLLAFGLIINFNTSNQVNLSMN
+                     TMMNLFFPPSISWLLFMMIYLLLTLIVVMMIIESSKAPMKLYK"
+     gene            9839..10920
+                     /gene="CYTB"
+                     /db_xref="GeneID:2667821"
+     CDS             9839..10919
+                     /gene="CYTB"
+                     /note="TAA stop codon is completed by the addition of 3' A
+                     residues to the mRNA"
+                     /codon_start=1
+                     /transl_except=(pos:10919,aa:TERM)
+                     /transl_table=5
+                     /product="cytochrome b"
+                     /protein_id="NP_945238.1"
+                     /db_xref="GeneID:2667821"
+                     /translation="MNKYKIMNPIINLPTPSNISYMWNMGSLLGMCLGIQILTGLFLA
+                     MNFSSDITTAFNMMSHIMRDVNNGWMIRSIHANGASLFFIMIYLHIGRGIYYSSFFFF
+                     KPWASGLIILFMLMATAFLGYVLPWGQMSFWGATVITNLLTAIPYVGTMMTQWIWGGF
+                     SVDNSTLNRFFSLHFLLPFLIAVLVMIHILLLHEKGSSNPLGVHLNIDKIPFHPYFTI
+                     KDLNMMLIVLFIFSMVIMIYPYSLTDSENFSMANPLITPPHIQPEWYFLFAYAILRSI
+                     PNKLGGVVALIFSIVIIITLPLTMNNKFSSFYFYPFKKLMFWTFVNTFFLLTYLGACP
+                     VEMPFIFMSQILTLIYFMFFMIIPLI"
+     tRNA            10921..10985
+                     /product="tRNA-Ser"
+                     /anticodon=(pos:10949..10951,aa:Ser,seq:tga)
+                     /codon_recognized="UCN"
+     gene            complement(10976..11923)
+                     /gene="ND1"
+                     /db_xref="GeneID:2667829"
+     CDS             complement(10976..11923)
+                     /gene="ND1"
+                     /codon_start=1
+                     /transl_table=5
+                     /product="NADH dehydrogenase subunit 1"
+                     /protein_id="NP_945239.1"
+                     /db_xref="GeneID:2667829"
+                     /translation="MLWYLSYIFLVVCVLVSVAFFTLMERKILGYIHVRKGPNKVGVM
+                     GLFQPFSDAIKLFSKEMNFMLYMNVLMYMFSPMLALILMMMLWFLYNWNYNQISYEYG
+                     LVIMLCISSLSVYVILWGGWSSNSKYSLLGAYRGVAQVISYEVSMAMILISMIFFCES
+                     FNIGKMLEFQDKFYLLFGYVSLFIIWVVTCFAETNRSPFDLSEGESELVSGFNIEYSS
+                     WGFAVLFMAEYGNMIFFSLVSSYLFMGGEGILFIKVMVMMMLFVVVRGTLVRYRYDKL
+                     MMMAWKVILPFSILMVMMNFFLKILFSWMVCINFSKKDY"
+     tRNA            complement(11924..11984)
+                     /product="tRNA-Leu"
+                     /anticodon=(pos:complement(11951..11953),aa:Leu,seq:taa)
+                     /codon_recognized="UUR"
+     tRNA            complement(11995..12055)
+                     /product="tRNA-Leu"
+                     /anticodon=(pos:complement(12022..12024),aa:Leu,seq:tag)
+                     /codon_recognized="CUV"
+     D-loop          12056..12505
+     rRNA            complement(12506..13719)
+                     /product="l-rRNA"
+     tRNA            complement(13720..13782)
+                     /product="tRNA-Val"
+                     /anticodon=(pos:complement(13753..13755),aa:Val,seq:ctt)
+     rRNA            complement(13783..14498)
+                     /product="s-rRNA"
+     D-loop          14499..14850
+     tRNA            14851..14918
+                     /product="tRNA-Ile"
+                     /anticodon=(pos:14881..14883,aa:Ile,seq:ata)
+     tRNA            complement(14927..14992)
+                     /product="tRNA-Gln"
+                     /anticodon=(pos:complement(14963..14965),aa:Gln,seq:ttt)
+ORIGIN      
+        1 ataaagtaag ctaaaataaa taagctagtg ggctcatacc ccaaaaatga ttattattcc
+       61 tttattaatt aatatattaa acttaattct ttattgaatt ttaggaatat ctattattat
+      121 aagattttcc actaattctt gattttcgtt ttgaatttct atagaaatta acataatagt
+      181 ttttattcct ttaataaatt caaaaaattt tttaacatgt aatagtataa ttaattattt
+      241 cattattcaa tccttagcat cttcaatatt tttaatttct tcaattttat attttatttt
+      301 tttaaactct attttttttt atattattat tttctctatt ttaattaaaa tagcctcagc
+      361 ccctttccat atatgatttc ctcaaattag agaaaatatc acaataaaat ctttcttttt
+      421 gttatctact ttgcaaaaaa taattcctct acaaatttta actaatttca ataatcaaaa
+      481 aattattatt tttattattt tatcggcagt aattggaact ttagggggtt ttaaccaaac
+      541 ctctatccga aaaattttag ctttctcatc aatctcccat ttaggatgaa taataacctt
+      601 aattataatt aaccaatatt tttgaattgt ttatttcatt ttatatacaa taattatttt
+      661 taaaattatt attcatataa aaattaattt tattaattca atcaataaca ttcacacaaa
+      721 aataataact aaacaaaata aatttcaatt attttcaact tttctttctt tagcaggatt
+      781 accccctttc ataggttttt tcataaaaat atttagtatt ctaatcatta ttaataaaat
+      841 tccttgaatt ttattaattt taatcccttc ctcacttgga aatatgtatt tttatacacg
+      901 gattatattt cctataatta tatcatataa ttcctttttt aaaaattata ataatttttc
+      961 gatgaaatca ttaacttttt tttttttgaa cactttaact tttattataa tcttcccttt
+     1021 tgttcaaata ttataagatt ttaagttaaa aaaactatat accttcaaag tataaattaa
+     1081 ataatcaaat ttaaatctta gaaattttct tcgttaaact tgcaatttaa tattttaaat
+     1141 aaaatataag atttaatttt ttagtaaaag aatgtttaat tcattaataa atttacaatt
+     1201 tatcacctta atcggccatt ttaccgcgat gacttttttc cacaaatcat aaagacattg
+     1261 gaacaatata tttaattttt ggtagatgat caactatagt tggtatgtct ataagaattt
+     1321 taattcgaac agaattaggt caacctggat cattaattgg aaacgatcaa atttataatg
+     1381 taattgttac agctcatgct tttattataa ttttttttat agtcatacca gtgataattg
+     1441 gaggatttgg gaattgatta gtacctttaa tgctaggagc tcccgatata gcttttcctc
+     1501 gaataaataa tttaagattt tggttattac caccatctat ttttcttctt cttaactcat
+     1561 ccttagttga gagaggagca ggaacaggat gaacagtata tccccctctt tcttcaaata
+     1621 ttgctcactc tggtgcctca gtagatatag ctattttttc tttacattta gcaggaattt
+     1681 cttctatttt aggagctatc aattttatta ctactattat caatatacga tctaatgctt
+     1741 taactttaga gcgaatacct ttattcgttt gatcagttct aattactgca attctacttc
+     1801 ttctttcttt gcctgttcta gcaggggcta ttactatact tttaacagat cgaaatttta
+     1861 atacttcatt ttttgaccct agagggggag gagaccccat tctttatcaa catctatttt
+     1921 ggttttttgg acatccagaa gtctacattc tcattttgcc tggatttggt ataatttctc
+     1981 atattatttg ctttcataca ggaaaaaaag aaccatttgg aaatttaggt ataatttacg
+     2041 ctatattagc tattggattt ttaggattta ttgtatgagc ccaccatata tttacagtgg
+     2101 gtatagatgt agatacacga gcatatttta cagctgctac aataattatt gccgttccta
+     2161 ctggaattaa gattttcaga tgattagcta ctcttcatgg gtctaacatt gaatttaact
+     2221 catcagtatt atgaacacta ggatttttat ttctatttac attaggagga ctaacaggaa
+     2281 ttattttatc aaattcatct cttgatatta ttcttcacga cacttattac gtagtagctc
+     2341 attttcatta tgttctatca ataggagcag tttttgcaat cataggatca attactcatt
+     2401 gatttccctt gttttttggt ttaaacataa actccatatg attaaaaatt caattttata
+     2461 caatatttat tggagtcaat ttaacatttt tcccacaaca tttcttagga ttaagaggaa
+     2521 tacctcgacg atattctgat tatccagatt tttttactaa atgaaatata atttcttcct
+     2581 taggaagaat aatttcagca attagtgtaa ttttttttat cataatttta tgagaaagaa
+     2641 ttatttgcaa acgaatcatt ataacttctc aattttctaa ttcctcacaa gaatgacaaa
+     2701 ttaattttcc cccatccgag cacacattta atcaaaataa cattttaatt aaaaactaat
+     2761 gataacatga tctaacatta tattttcgga tagaaattct ccaattatag aacaaataat
+     2821 ttttttccat gatcattcta tacttattat tataataatt acaattgtaa ccttttatat
+     2881 gattactaat attttactaa attcttttac ttcacgattc ttaatagaag gccaagaaat
+     2941 tgaaactgtt tgaacaatta ttcctgcaat tactttaatt tttattgcct ttccttctct
+     3001 tcgattatta tacctccttg atgaatcttt ttcttcatca attacaatta aagtaattgg
+     3061 tcatcaatga tattgatctt acgaatattc agatttcaat attgatttcg actcttttat
+     3121 aattccatcc tcagacatat ctcttaattc ttttcgttta ttagaagttg acaatcgtct
+     3181 tgttattccc tttaacataa atattaaata tataattact tcagctgacg ttattcattc
+     3241 ttgaaccgtt ccttcacaag gtttaaaaat agatgctgtt ccaggacgac ttaatcaatt
+     3301 atcatcatta tcaaatcgtc caggtttatt tttcggacaa tgttctgaaa tttgtggggc
+     3361 caatcacaga tttataccaa tcacattaga agtaacttca attaataact tcattaaatg
+     3421 attaaaaaac ttttcattga atggctgaaa atttaagcaa tggtctctta aaccaattta
+     3481 tagtatttgt actttcaatg aaataaacta gttaaattaa taacgttaga atgtcattct
+     3541 taaattacaa taagtgttta ttaataccac aattatttcc tataaattga atatttatga
+     3601 cactaacttt tattttttta tttattttta ctttttcttt aacttttttt tttccaatgt
+     3661 ttactcctaa atctattttt acaaataaaa ttaaagccaa taaaatattt aaatgataac
+     3721 aaatttattc tcaatttttg atccatctac ttcctcaatt tttagattaa attgaattac
+     3781 tattttaaga attattatta ttccatctcc attttgaatc acaccctccc gaattcaaat
+     3841 aatttggaaa ataatattta agtttatttc aattgaaata aaagcaaatt tatccaacaa
+     3901 aacccaaaaa tttttatttc tactagtttc tttattttca attattatat tatcaaattt
+     3961 attaggatta attccttatg tattcactcc ctctagtcat attatatttt ctatagcatt
+     4021 cgcttttcct atttgaattt ctttaatatt atatggatga attaatcatt ttaataaaat
+     4081 gataatccat ttagtaccaa taggatcacc aggaatatta actattttta tagttttaat
+     4141 tgaaactatt agaaatgtaa ttcgccctat tactttatct gttcgattat cagcaaacat
+     4201 aattagagga catttattaa ttcatttatt aacatcaatt ccttacaact caaatcaaat
+     4261 atttataata attataccaa ttattgtagc tctaatattt ttagaatcag ctgtagcttt
+     4321 aattcaaaga tatgttttca ttactcttgt gtctctttat actaatgaaa tttaaaccaa
+     4381 tgatatttca tccttttcat atagtcgaca aaagaccttg acccttaact agagccatta
+     4441 ctaccctaac tataataatt agtattattc aaatacttca ttataaattt tctattataa
+     4501 ctttattttt tttaattctt cttttattgt caatattaca atgatggcga gatgtatctc
+     4561 gtgaagcatc acttcaaggt aatcatactt ccaacgtaat ttgggggtta aaactaggta
+     4621 taattctttt tattgtttct gaaatttttt tttttatttc atttttttga gcatttttcc
+     4681 atagaatgtt atctcctaac attgaattag gaagaatctg acctcctcat aatattattc
+     4741 ctttcaatcc atttgaaatt ccattactta atactaccat tttaatttct tcaggaattt
+     4801 cagtttcatg agctcatcat agtttaataa ataacaattt taatgaaact tataagtctt
+     4861 tactaattac aattttatta ggtattctat ttactatatt acaaatatga gaatattctc
+     4921 aggctcagtt ttccattaga gacagaattt ttggtactac tttttttgta acaacaggat
+     4981 tccatggtct tcatgttatt attggtacta catttttatt tgttacatta atacgaatta
+     5041 ataaaaatct cttatcttcc actcatcatt ttggattcga agcagcagcc tgatactggc
+     5101 attttgttga cgtagtctga ttatttttat tcacatttat atactgatga atttattact
+     5161 atattagtat aaaaattaca tataatttcc aattataaaa tctaatttga tatagtaatt
+     5221 aaaataataa caatttttat tattcctttt gtaattataa ttatttcaat aattttatct
+     5281 aaaaataaat ttatagacaa ggaaaaatta tcaccatttg aatgcggatt tgatccattt
+     5341 tctatttcac gaatatcatt ttctttaaaa ttttttataa tcgctattat ttttttaatt
+     5401 tttgatattg aaattatttt aattcttcct tttcctttta ttttaagaaa aaaaattatt
+     5461 ttcccgatta caattacaat tattataatt attattttac taggtttact atatgaatga
+     5521 aataaaggca tacttgaatg aataaaatag aaaagtattt aaattaataa aatctaattt
+     5581 gcatttagaa attggttttc cccttttcta tttaaaataa agcgatattt tgcaatcagt
+     5641 ttcgacctga tcttagaaaa acttttctat tttttaatag aagccaaaaa aagaggctat
+     5701 tcactgttaa tgaattaatt gttttaacct attaaatttc cttaagatta attaaattag
+     5761 acttctaatc taataaaaat gataaaatca tttaatcttt ttttatagtg taaataacac
+     5821 ataacatttt cattgttaag atgataggaa aatctaaaaa aaatttttct caaataaatt
+     5881 tttctttaca ttttcagtgt aatattttta ttataaacta tgagaaaaat taaattataa
+     5941 ttaaaataat aataacatat ctaatcaaaa ttaacaaaac agaatttaaa taattatttt
+     6001 ggaatcattg tcttattgtt cttccttttt ctataaaatt taataatatt ctaggcccaa
+     6061 attcctctat tcacatccaa tcatattctc tatattttct tattttttta tacgaaaata
+     6121 agaaaatata tctggttaaa aatgatataa atcacatact tcttaaaaaa atataaatat
+     6181 tccctattct aaatccctta attttattaa tatataaaat aaaaaaaatt agaaatataa
+     6241 atacaattaa aaataaattt aacaatttag agaaatttga taaaacaact aattcctcat
+     6301 aagaaaaaat taatcatctt attaaatttc ctaataaaat tactgttaac cttaatatat
+     6361 aaatagggaa aattattttc ttatccaaat ctactctata atataatctt attataatcc
+     6421 cttttcacac aacataatac attatccgta tacaatacat aacagttaat cctgttctta
+     6481 caattaataa taacaaataa attatatttt catttctcat ataaacatat tctaaaatta
+     6541 aatcttttga ataaaatcct cctataaaag gaaaaccaaa taaagatatt cttgctaaac
+     6601 ctatacaacc acaaatcata ggtctataag aaaagaaatt ccctaaatac cgtaaatctt
+     6661 gaactccact catattatga attactaacc cagcacataa aaataatata gatttgaata
+     6721 gagcatgtat aagtaaatga aaaaaagcaa attccacctt tcctaaagat aaaattatta
+     6781 taatcaaacc caattgactt aaagtagaaa aagcaataat ttttttaaaa tctatttcta
+     6841 gatttgcccc tactcctgct ataaataatg ttaacctaga aaaaaaaaat aaaatttcag
+     6901 aaaataaacc aattttaaat aaaaaattaa atcggattaa taaataaata cctgcagtaa
+     6961 ccaaagttga tgaatgtact aatgaagaga cgggagtagg ggcagctatt gccgctggta
+     7021 atcatgatga aaaaggaatt tgagctcttt tagttatacc agcaataata actaaaactc
+     7081 cgcaaaacaa atatatttta ttatatataa ttatatcata acaaccaaaa tttattaaaa
+     7141 acaccaaagc taataaaata gctacatcac ccacacgatt tctcataact gtaatcattc
+     7201 ctgagttata ggaatctttt ctttggtaat aaattactaa caaataagaa actaacccta
+     7261 gtccatctca acccaaaata attataatta aattagggca tataattaac attactattg
+     7321 ataaaacaaa taatagaact attaaacaaa aataattttt attattatca cctaatatat
+     7381 atctatctct ataaataatt accattgaag aaacaaacaa aacaacaaat aaaaataata
+     7441 ttgatactca atccactaaa aaatacattt ttatttccat atttaataaa caatacaaaa
+     7501 tatactcaat aataaaaatc ttattaaaaa aaataacaaa aagaaaaaaa tatataacca
+     7561 aaaatcttat aactaataaa aaaaaacctc atctaataaa cactacctaa tgtaattaac
+     7621 atctataatt ccacaaatta ttattttttc ataaactaat taagtaaatt caagttaaaa
+     7681 aacattccat ttttaaaatt caaacaatta ttgggaaaaa atgaaatatt ataaccatat
+     7741 attcacgtat ttcaattatt ttaatagaaa aaattattca accttcccca tgttgagtat
+     7801 aactatatat atacaatgaa taaccagctc taacaaaaga aatcactcct aaaggcagta
+     7861 ttaatcaaaa actatatttt attaatcttc ccattaaaaa aatttcccca aataaattta
+     7921 ttcttagagg ggctgacata ttagcaactc tcattaaaaa ccatcacaaa gataaattag
+     7981 gaaaaatttt tccaattcct tttaatagta ttacactacg agtaaaaaat cgttcgtaca
+     8041 taaaattagc caaacaaaat aatccagaag aacataatcc gtgtccaatt attaacaata
+     8101 aacttccata agaacctcaa aatcttattc ttattcttcc ccctaatact acacctatat
+     8161 gacaaacaga cgagtaagca atcaaagcct taatgtcaac ttgaaataaa catataatac
+     8221 caatcaacat tccccctact acagacaaca caacaattaa acctcctatt tttattaatt
+     8281 cctctatata tattattcta aaacgatata atccataaat tcctaatttt aataatacag
+     8341 ctgccaaaat tatagaacca gaaattggag cctcaacgtg agctttaggt aatcataaat
+     8401 gaagtataaa tataggaact tttactaaaa atccaagaat tattaaataa aatacgtatc
+     8461 caattctgta ttccataatt cttatataaa aataatgaag ggaaaaaccc ccgttaatta
+     8521 ttataataat taataaagga taagatccaa ataatgtata taacaatata tacataccgg
+     8581 cttgaagacg ctcaggttgg tttcctcaat taaaaataat tataataatt gggaacaaaa
+     8641 cactttcaaa aaaaaaataa aatcttaata aatttattga aaaaaaacat ataaataaaa
+     8701 aaaaaagcat taaacttaca tacattataa atattttatt atttcataat tcatcaaaaa
+     8761 ctctggatat tattattaaa taaataactc aaatagttaa tattattaaa cctattctca
+     8821 ttaagtcccc ccctaatatt aatctatcat aaaagactca gccttttata aaactagaaa
+     8881 aaaaaaaaaa aaaaaaaatt attataataa atactattat atctaaccct gtcaacttta
+     8941 ttactaaaca aattattatt aacaacatta ttaaaatttt taacatttta gtaaaattat
+     9001 tgaagataat ttatcatttc cataataaaa atttattgat actaatatcc ccaatcccaa
+     9061 tcttgcttca caaacaataa taattaaata aagaattact ttagttaaag tgaaaaaaat
+     9121 taaagaaaaa actattaata taaaaatacc taaatacata tactcaaaac ataataaaat
+     9181 aattataaca tgtctccggt taactaacaa aaccaataat cctactatat atattataaa
+     9241 tgaaatttct atcattaatt ttattaataa atgttataat aatttaatta aaaatattgg
+     9301 ttttgtaaac caaaattgat ttattcttat aacttcagaa aagaaaacct ctttaaatct
+     9361 ccaaaattta tgtactatat aatactattt tctgaaattt tactttgttt aaatatttta
+     9421 attatatcct tttttttatt taatcatcct ataactatac taattcttat tatttcaact
+     9481 actattataa tttcaatttt aagaataaaa tttttaaaga tgatatggtt atcattaatt
+     9541 ttaattttat taattcttgg aggaatatta attttatttc tttatttgat tagtctaatt
+     9601 cctaacaaaa aaataatttt taaaaaaaaa atattattat tgttagcatt tggtttaatt
+     9661 attaatttta atacatctaa tcaagtaaat ttatctataa atactataat aaacttattt
+     9721 ttccctcctt caattagatg acttttattt ataataattt atttattatt aacgttgatt
+     9781 gtagtaataa taattattga atcttctaaa gctcctataa aactttataa ataaactaat
+     9841 gaacaaatat aaaattataa atcctattat taatcttccc acaccgtcta atatttcata
+     9901 tatatgaaat atggggtcac tactaggaat atgtcttgga attcaaattt taacaggatt
+     9961 atttttagca ataaatttct ccagagatat taccaccgct tttaatataa taagacatat
+    10021 tatacgagat gttaacaacg gatggataat tcggtcaatt catgcaaatg gagcttcgtt
+    10081 attttttatt ataatttatc ttcatattgg gcgaggaatt tactattcat cttttttttt
+    10141 tttcaagcct tgagcttcag gtttaattat tctttttata ttaatagcta cagctttttt
+    10201 aggttatgtg ctaccctgag gacaaatatc tttttgaggg gcaacagtta ttactaatct
+    10261 tctaacagca attccttatg taggaactat aataactcaa tggatttgag gaggattttc
+    10321 tgttgacaat agaacattaa accgattttt ttctcttcat tttcttttac cttttttaat
+    10381 tgctgttctt gtaataattc acattttatt gcttcatgaa aaaggttctt ctaacccctt
+    10441 aggagttcat cttaatattg ataaaattcc attccatcct tattttacta ttaaagattt
+    10501 aaatataata ttaattgttt tatttatttt ctctatagtt attataattt atccatactc
+    10561 attaaccgat tcagaaaatt tctctatagc aaacccttta attactcctc cccacattca
+    10621 acctgaatga tattttttat ttgcatatgc tattttacga tcaattccta ataaattagg
+    10681 gggagtagta gctttaattt tttctattgt aattattatt actcttcctt taactataaa
+    10741 taataaattt tcttcatttt atttttaccc ctttaaaaaa cttatatttt gaacttttgt
+    10801 caatactttt ttccttttaa catatttagg agcttgccct gtagaaatac catttatttt
+    10861 tataagacaa attttaactt taatttactt tatattcttc atgattattc ctttaattta
+    10921 gattatttaa ctatataagt atatattttg aaaatataaa aaagaaagga attttctaat
+    10981 aatctttttt tctaaaattg atacaaacta ttcaagaaaa cagaattttt aaaaaaaaat
+    11041 ttattataac tattaaaatt ctaaaaggta aaattacttt tcaagctatt attattaatt
+    11101 tatcgtatcg atatcgaaca agtgttccac gaaccactac aaataacatt attataacta
+    11161 taaccttaat aaataaaatt ccctctcccc ccataaataa ataagaacta actaaactaa
+    11221 aaaaaattat atttccatat tcagccataa acaaaacagc aaaaccccat gagctatatt
+    11281 caatattaaa acctgacacc aattcggact ctccttctga taaatcaaaa ggagagcggt
+    11341 ttgtttccgc aaaacaagtc actactcaaa taataaataa actgacatat ccaaacaata
+    11401 aataaaattt gtcttgaaat tctaatattt tcccaatatt aaatctttca caaaaaaaaa
+    11461 ttattctaat taaaattata gctattctta cctcataaga aataacctgg gcaactccac
+    11521 gatatgctcc taacaaggaa tatttagaat tagaagacca accacctcat aaaattacat
+    11581 aaacacttaa actagaaata cataacataa ttactaaacc atattcataa gaaatttgat
+    11641 tataatttca attgtataaa aatcataaca ttattattaa aattaaagct aatataggag
+    11701 aaaatatata tattaataca tttatgtata acataaaatt tatttccttt ctaaaaagtt
+    11761 taatagcatc tctaaaaggc tgaaataatc ccataacccc tactttatta gggcctttac
+    11821 gaacatgaat ataccctaaa atttttcgct ctataagagt aaaaaaagca actctaacca
+    11881 aaacacatac cactaaaaaa atataactta aatatcataa cattattaaa gggaaaccca
+    11941 taaaggaagc ttaaattcct cgcattaaat tctgccactt taattatttt tttttactaa
+    12001 ctggaaaacc atcttcaaat tctaaaattg atacattata ttttgctaaa ttagttataa
+    12061 ttattttact tgtatagatt ttcctaaatt accttttatt tctttatttt ttcccactta
+    12121 taaagaaata aaaggaatgt aaattttatt tcatgtctat gtgttatctt tatgtatgta
+    12181 attgtaaata tataagttct tatatttccc gaggacggga aatttgctat cttaaaggtt
+    12241 attaaattga agaaataatt atttcttcaa tttttagtgt tattaatcac atataaatgt
+    12301 aattttgtct taaattaaaa ttaatttata tacatttaaa aacctaaatt aaatgaaatt
+    12361 aatattacgt gccccttatt ttatgaaaat atgttatcat acaacccgct gaagagctac
+    12421 ttagtttttt ccaaaaaatt tcaattaaat ctttgatttt tttctaaatt aaacacaaaa
+    12481 aaaatataat gcttactaaa attatacttt ttaaataaat aattattttt taatattcct
+    12541 ttcgtactaa ttaaaaaaaa attaaaataa agatagaaac caacctggct tacgccggtc
+    12601 tgaactcaga tcatgtagga atttaaaagt tgaacaaact ccttaattta acttcttcat
+    12661 taaataagta tcctaatcca acatcgaggt cgcaatcaat tttatcaata tgagctatcc
+    12721 aaaattatta cgctgttatc cctagagtat tttattcatt taatcaatat tattggatca
+    12781 aatttttaaa taattaacaa aaagattctt tatcttttta agtcgcccca actaattatt
+    12841 tttttcaaaa aaattttttt gaaaaaaata ataaaattca tagggtcttc ttgtccctta
+    12901 attttatttt tgcctctgca cataaaaagt taacttctat atttattaaa aagacagatt
+    12961 taaattgttc tatcattctt ttagcactca tttaaagcct tatttcaata ccttcgtata
+    13021 gtcaaaatac cacagcaatt taataatctc attgagcaga taatacattt tattatttca
+    13081 aaatgaaatg tttttgataa acagccaact taataagaat tttgccgaat tcctcattaa
+    13141 caattctatt ttaaaattaa tttttaaatt aaataaaaaa aatttattct tatactaatt
+    13201 ttttcatttt tatacaaatt tacaattaaa ttaattatta aatataatta aatttcatta
+    13261 ctatttaaat taatttttta taacaaaaaa aagaaaattt cattcctttt ttaggaaaaa
+    13321 ttaaattaat tataatttat taaataagct tatccctact taatttttct atatttttaa
+    13381 aataaaaaat attcattcta tagatagata taaaatctcc ttataataac cagatatcac
+    13441 tatttttgaa aaaaatttca tttctatttt tatattattt aattatttat aacaaattaa
+    13501 atttttataa aaaaatagat caaaataatt tcgggaaata taaatattta atttttttta
+    13561 aaaaaccctt atgcaaaagg tacaaaacaa ttactattta aattttaatt aattaaattt
+    13621 ttcaatttcc ttttcagttc taattatatt ttaatctttc tttaatatta catataaaaa
+    13681 acttatataa ttaactttat taattttaat acttaaaaat tgaaatggtt taacaaaact
+    13741 aattttcatt gtaagtgaaa caccatttat gatttcatct caaaaaacac tttccagtat
+    13801 ttttactttg ttacgactta tctcttgaaa gagagcgacg ggcgatatgt gcatatttta
+    13861 gagctttatt caataaaaca taatatttat tatttacttt taaatcctat tttaaaatat
+    13921 ttcaattggt ttttattata aaaatcaatg taattcactt cattcataat cttaagttgc
+    13981 accttgactt aattttcttt ttttaaaaaa attgtaataa ttaattattc aatataatta
+    14041 atcatagtgg tatacaaact gatcctaact agattaagta agatttaggg gttttatcca
+    14101 ttacagagca aattcctcta aaaagcttaa aataccgcca aaactttttg ttttcataaa
+    14161 taatatatac taacaaaatt aagcttacaa tagtagggta tctaatccta gtttattaat
+    14221 aaatttttaa gacacaataa ataaaatatt tttaaatctt tttaatttca cctatgaaga
+    14281 ttattactct attaattttt ttttctttat aaaattaaaa aaattaactt gcttgtataa
+    14341 ccgcggcggc tggcacaagc atcgccaagt ttaaaattaa taacttgttt catatttttg
+    14401 aaaatattta aaatttttct tctataattt attattttat aaattaaata tataaagact
+    14461 attaaaagat tctttttaat aaaaccacgc ttgaattctt atattacctt ttatttcttt
+    14521 attttttccc acttataaag aaataaaagg aatgtaaatt ttatttcatg tctatgtgtt
+    14581 atctttatgt atgtaattgt aaatatataa gttcttatat ttcccgagga cgggaaattt
+    14641 gctatcttaa aggttattaa attgaaggga taattatttc ttcaattctt tggtgttata
+    14701 aatcacatat aaatgtaact ttgtcttaaa ttaaaattct ttcagtatac tttaattaga
+    14761 acaattaaat gaaattcata ttacgtgccc cttattttaa aataaatgta tttatacttc
+    14821 aagaaaataa attacgattt tgagtataaa aataaaatgc ctgaataaag ggttatcttg
+    14881 ataggataaa ttatgtgtta tttatttcac ttttattagt ttcatattag ttttaataaa
+    14941 attaattatt acttataaaa tcaaaattta tcgtgcttta caccaaaaac tatttttttt
+    15001 aatattt
+//
+
+LOCUS       OM840113                 765 bp    DNA     linear   INV 30-MAR-2023
+DEFINITION  Ixodes holocyclus isolate B57 cytochrome c oxidase subunit I (COX1)
+            gene, partial cds; mitochondrial.
+ACCESSION   OM840113
+VERSION     OM840113.1
+KEYWORDS    .
+SOURCE      mitochondrion Ixodes holocyclus (paralysis tick)
+  ORGANISM  Ixodes holocyclus
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Chelicerata; Arachnida;
+            Acari; Parasitiformes; Ixodida; Ixodoidea; Ixodidae; Ixodinae;
+            Ixodes.
+REFERENCE   1  (bases 1 to 765)
+  AUTHORS   Egan,S.L., Evans,M. and Oskam,C.L.
+  TITLE     Records of Australian ticks
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 765)
+  AUTHORS   Egan,S.L., Evans,M. and Oskam,C.L.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (26-FEB-2022) College of Science, Health, Engineering and
+            Education, Murdoch University, 90 South Street, Murdoch, Western
+            Australia 6150, Australia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..765
+                     /organism="Ixodes holocyclus"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /isolate="B57"
+                     /host="Perameles nasuta (Long-nosed bandicoot)"
+                     /db_xref="taxon:65647"
+                     /dev_stage="Nymph"
+                     /geo_loc_name="Australia: New South Wales"
+                     /note="PI1129"
+     gene            <1..>765
+                     /gene="COX1"
+     CDS             <1..>765
+                     /gene="COX1"
+                     /codon_start=3
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="ULU82685.1"
+                     /translation="DIGTMYLIFGSWSTMVGMSMSILIRTELGQPGSLIGNDQIYNVI
+                     VTAHAFIMIFFMVMPVMIGGFGNWLVPLMLGAPDMAFPRMNNLSFWLLPPSIFLLLNS
+                     SLVESGAGTGWTVYPPLSSNIAHSGASVDMAIFSLHLAGISSILGAINFITTIINMRS
+                     NALTLERMPLFVWSVLITAILLLLSLPVLAGAITMLLTDRNFNTSFFDPSGGGDPILY
+                     QHLFWFFGHPEVYILILPGFGMISHIICFHTGKKEP"
+ORIGIN      
+        1 aagacattgg aacaatatat ttaatttttg gtagatgatc aactatagtt ggtatgtcta
+       61 taagaatttt aattcgaaca gaattaggcc aacctggatc attaattgga aacgatcaaa
+      121 tttataatgt aattgttaca gctcatgctt ttattataat tttttttata gtcataccag
+      181 taataattgg aggatttggg aattgattag tacctttaat gctaggagct cccgatatag
+      241 cttttcctcg aataaataat ttaagatttt ggttattacc accatctatt tttcttcttc
+      301 ttaactcatc cttagttgag agaggagcag gaacaggatg aacagtatat ccccctcttt
+      361 cttcaaatat tgctcactct ggtgcctcag tagatatagc tattttttct ttacatttag
+      421 caggaatttc ttctatttta ggagctatca attttattac tactattatc aatatacgat
+      481 ctaatgcttt aactttagag cgaatacctt tattcgtttg atcagttcta attactgcaa
+      541 ttctacttct tctttctttg cctgttctag caggggctat tactatactt ttaacagatc
+      601 gaaattttaa tacttcattt tttgacccta gagggggagg agaccccatt ctttatcaac
+      661 atctattttg gttttttgga catccagaag tctacattct cattttacct ggatttggta
+      721 taatttctca tattatttgc tttcatacag gaaaaaaaga accat
+//
+
+LOCUS       OM840110                 762 bp    DNA     linear   INV 30-MAR-2023
+DEFINITION  Ixodes holocyclus isolate B2 cytochrome c oxidase subunit I (COX1)
+            gene, partial cds; mitochondrial.
+ACCESSION   OM840110
+VERSION     OM840110.1
+KEYWORDS    .
+SOURCE      mitochondrion Ixodes holocyclus (paralysis tick)
+  ORGANISM  Ixodes holocyclus
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Chelicerata; Arachnida;
+            Acari; Parasitiformes; Ixodida; Ixodoidea; Ixodidae; Ixodinae;
+            Ixodes.
+REFERENCE   1  (bases 1 to 762)
+  AUTHORS   Egan,S.L., Evans,M. and Oskam,C.L.
+  TITLE     Records of Australian ticks
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 762)
+  AUTHORS   Egan,S.L., Evans,M. and Oskam,C.L.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (26-FEB-2022) College of Science, Health, Engineering and
+            Education, Murdoch University, 90 South Street, Murdoch, Western
+            Australia 6150, Australia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..762
+                     /organism="Ixodes holocyclus"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /isolate="B2"
+                     /host="Perameles nasuta (Long-nosed bandicoot)"
+                     /db_xref="taxon:65647"
+                     /dev_stage="Female"
+                     /geo_loc_name="Australia: New South Wales"
+                     /note="PI1592"
+     gene            <1..>762
+                     /gene="COX1"
+     CDS             <1..>762
+                     /gene="COX1"
+                     /codon_start=3
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="ULU82682.1"
+                     /translation="IGTMYLIFGSWSTMVGMSMSILIRTELGQPGSLIGNDQIYNVIV
+                     TAHAFIMIFFMVMPVMIGGFGNWLVPLMLGAPDMAFPRMNNLSFWLLPPSIFLLLNSS
+                     LVESGAGTGWTVYPPLSSNIAHSGASVDMAIFSLHLAGISSILGAINFITTIINMRSN
+                     ALTLERMPLFVWSVLITAILLLLSLPVLAGAITMLLTDRNFNTSFFDPSGGGDPILYQ
+                     HLFWFFGHPEVYILILPGFGMISHIICFHTGKKEP"
+ORIGIN      
+        1 acattggaac aatatattta atttttggta gatgatcaac tatagttggt atgtctataa
+       61 gaattttaat tcgaacagaa ttaggtcaac ctggatcatt aattggaaac gatcaaattt
+      121 ataatgtaat tgttacagct catgctttta ttataatttt ttttatagtc ataccagtga
+      181 taattggagg atttgggaat tgattagtac ctttaatgct aggagctccc gatatagctt
+      241 ttcctcgaat aaataattta agattttggt tattaccacc atctattttt cttcttctta
+      301 actcatcctt agttgagaga ggagcaggaa caggatgaac agtatatccc cctctttctt
+      361 caaatattgc tcactctggt gcctcagtag atatagctat tttttcttta catttagcag
+      421 gaatttcttc tattttagga gctatcaatt ttattactac tattatcaat atacgatcta
+      481 atgctttaac tttagagcga atacctttat tcgtttgatc agttctaatt actgcaattc
+      541 tacttcttct ttctttgcct gttctagcag gggctattac tatactttta acagatcgaa
+      601 attttaatac ttcatttttt gacccgagag ggggaggaga ccccattctt tatcaacatc
+      661 tattttggtt ttttggacat ccagaagtct acattctcat tttacctgga tttggtataa
+      721 tttctcatat tatttgcttt catacaggaa aaaaagaacc at
+//
+
+LOCUS       OM840109                 761 bp    DNA     linear   INV 30-MAR-2023
+DEFINITION  Ixodes holocyclus isolate B1 cytochrome c oxidase subunit I (COX1)
+            gene, partial cds; mitochondrial.
+ACCESSION   OM840109
+VERSION     OM840109.1
+KEYWORDS    .
+SOURCE      mitochondrion Ixodes holocyclus (paralysis tick)
+  ORGANISM  Ixodes holocyclus
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Chelicerata; Arachnida;
+            Acari; Parasitiformes; Ixodida; Ixodoidea; Ixodidae; Ixodinae;
+            Ixodes.
+REFERENCE   1  (bases 1 to 761)
+  AUTHORS   Egan,S.L., Evans,M. and Oskam,C.L.
+  TITLE     Records of Australian ticks
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 761)
+  AUTHORS   Egan,S.L., Evans,M. and Oskam,C.L.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (26-FEB-2022) College of Science, Health, Engineering and
+            Education, Murdoch University, 90 South Street, Murdoch, Western
+            Australia 6150, Australia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..761
+                     /organism="Ixodes holocyclus"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /isolate="B1"
+                     /host="Perameles nasuta (Long-nosed bandicoot)"
+                     /db_xref="taxon:65647"
+                     /dev_stage="Female"
+                     /geo_loc_name="Australia: New South Wales"
+                     /note="PI387"
+     gene            <1..>761
+                     /gene="COX1"
+     CDS             <1..>761
+                     /gene="COX1"
+                     /codon_start=2
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="ULU82681.1"
+                     /translation="IGTMYLIFGSWSTMVGMSMSILIRTELGQPGSLIGNDQIYNVIV
+                     TAHAFIMIFFMVMPVMIGGFGNWLVPLMLGAPDMAFPRMNNLSFWLLPPSIFLLLNSS
+                     LVESGAGTGWTVYPPLSSNIAHSGASVDMAIFSLHLAGISSILGAINFITTIINMRSN
+                     ALTLERMPLFVWSVLITAILLLLSLPVLAGAITMLLTDRNFNTSFFDPSGGGDPILYQ
+                     HLFWFFGHPEVYILILPGFGMISHIICFHTGKKEP"
+ORIGIN      
+        1 cattggaaca atatatttaa tttttggtag atgatcaact atagtgggta tgtctataag
+       61 aattttaatt cgaacagaat taggtcaacc tggatcatta attggaaacg atcaaattta
+      121 taatgtaatt gttacagctc atgcttttat tataattttt tttatagtca taccagtgat
+      181 aattggagga tttgggaatt gattagtacc tttaatgcta ggagctcccg atatagcttt
+      241 tcctcgaata aataatttaa gattttggtt attaccacca tctatttttc ttcttcttaa
+      301 ctcatcctta gttgagagag gagcaggaac aggatgaaca gtatatcccc ctctttcttc
+      361 aaatattgct cactctggtg cctcagtaga tatagctatt ttttctttac atttagcagg
+      421 aatttcttct attttaggag ctatcaattt tattactact attatcaata tacgatctaa
+      481 tgctttaact ttagagcgaa tacctttatt cgtttgatca gttctaatta ctgcaattct
+      541 acttcttctt tctttgcctg ttctagcagg ggctattact atacttttaa cagatcgaaa
+      601 ttttaatact tcattttttg accctagagg gggaggagac cccattcttt atcaacatct
+      661 attttggttt tttggacatc cagaagtcta cattctcatt ttacctggat ttggtataat
+      721 ttctcatatt atttgctttc atacaggaaa aaaagaacca t
+//
+
+LOCUS       MW012564                 567 bp    DNA     linear   INV 29-APR-2021
+DEFINITION  Ixodes holocyclus isolate Con_26-3_JS4794 cytochrome c oxidase
+            subunit I (COX1) gene, partial cds; mitochondrial.
+ACCESSION   MW012564
+VERSION     MW012564.1
+KEYWORDS    .
+SOURCE      mitochondrion Ixodes holocyclus (paralysis tick)
+  ORGANISM  Ixodes holocyclus
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Chelicerata; Arachnida;
+            Acari; Parasitiformes; Ixodida; Ixodoidea; Ixodidae; Ixodinae;
+            Ixodes.
+REFERENCE   1  (bases 1 to 567)
+  AUTHORS   Chandra,S., Harvey,E., Emery,D., Holmes,E.C. and Slapeta,J.
+  TITLE     Unbiased characterisation of the 'infectome' of questing ticks
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 567)
+  AUTHORS   Chandra,S.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (16-SEP-2020) Sydney School of Veterinary Science,
+            University of Sydney, McMaster Building B14, Camperdown, NSW 2006,
+            Australia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..567
+                     /organism="Ixodes holocyclus"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /isolate="Con_26-3_JS4794"
+                     /db_xref="taxon:65647"
+                     /sex="female"
+                     /geo_loc_name="Australia: Coraki, NSW"
+                     /identified_by="S Chandra"
+     gene            <1..>567
+                     /gene="COX1"
+     CDS             <1..>567
+                     /gene="COX1"
+                     /codon_start=1
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="QNT10343.1"
+                     /translation="VGMSMSILIRTELGQPGSLIGNDQIYNVIVTAHAFIMIFFMVMP
+                     VMIGGFGNWLVPLMLGAPDMAFPRMNNLSFWLLPPSIFLLLNSSLVESGAGTGWTVYP
+                     PLSSNIAHSGASVDMAIFSLHLAGISSILGAINFITTIINMRSNALTLERMPLFVWSV
+                     LITAILLLLSLPVLAGAITMLLTDRNFNT"
+ORIGIN      
+        1 gttggtatgt ctataagaat tttaattcga acagaattag gtcaacctgg atcattaatt
+       61 ggaaacgatc aaatttataa tgtaattgtt acagctcatg cttttattat aatttttttt
+      121 atagtcatac cagtgataat tggaggattt gggaattgat tagtaccttt aatgctagga
+      181 gctcccgata tagcttttcc tcgaataaat aatttaagat tttggttatt accaccatct
+      241 atttttcttc ttcttaactc atccttagtt gagagaggag caggaacagg atgaacagta
+      301 tatccccctc tttcttcaaa tattgctcac tctggtgcct cagtagatat agctattttt
+      361 tctttacatt tagcaggaat ttcttctatt ttaggagcta tcaattttat tactactatt
+      421 atcaatatac gatctaatgc tttaacttta gagcgaatac ctttattcgt ttgatcagtt
+      481 ctgattactg caattctact tcttctttct ttgcctgttc tagcaggggc tattactata
+      541 cttttaacag atcgaaattt taatact
+//
+
+LOCUS       MW012563                 567 bp    DNA     linear   INV 29-APR-2021
+DEFINITION  Ixodes holocyclus isolate Con_26-2_JS4793 cytochrome c oxidase
+            subunit I (COX1) gene, partial cds; mitochondrial.
+ACCESSION   MW012563
+VERSION     MW012563.1
+KEYWORDS    .
+SOURCE      mitochondrion Ixodes holocyclus (paralysis tick)
+  ORGANISM  Ixodes holocyclus
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Chelicerata; Arachnida;
+            Acari; Parasitiformes; Ixodida; Ixodoidea; Ixodidae; Ixodinae;
+            Ixodes.
+REFERENCE   1  (bases 1 to 567)
+  AUTHORS   Chandra,S., Harvey,E., Emery,D., Holmes,E.C. and Slapeta,J.
+  TITLE     Unbiased characterisation of the 'infectome' of questing ticks
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 567)
+  AUTHORS   Chandra,S.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (16-SEP-2020) Sydney School of Veterinary Science,
+            University of Sydney, McMaster Building B14, Camperdown, NSW 2006,
+            Australia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..567
+                     /organism="Ixodes holocyclus"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /isolate="Con_26-2_JS4793"
+                     /db_xref="taxon:65647"
+                     /sex="female"
+                     /geo_loc_name="Australia: Coraki, NSW"
+                     /identified_by="S Chandra"
+     gene            <1..>567
+                     /gene="COX1"
+     CDS             <1..>567
+                     /gene="COX1"
+                     /codon_start=1
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="QNT10342.1"
+                     /translation="VGMSMSILIRTELGQPGSLIGNDQIYNVIVTAHAFIMIFFMVMP
+                     VMIGGFGNWLVPLMLGAPDMAFPRMNNLSFWLLPPSIFLLLNSSLVESGAGTGWTVYP
+                     PLSSNIAHSGASVDMAIFSLHLAGISSILGAINFITTIINMRSNALTLERMPLFVWSV
+                     LITAILLLLSLPVLAGAITMLLTDRNFNT"
+ORIGIN      
+        1 gttggtatgt ctataagaat tttaattcga acagaattag gtcaacctgg atcattaatt
+       61 ggaaacgatc aaatttataa tgtaattgtt acagctcatg cttttattat aatttttttt
+      121 atagtcatac cagtgataat tggaggattt gggaattgat tagtaccttt aatgctagga
+      181 gctcccgata tagcttttcc tcgaataaat aatttaagat tttggttatt accaccatct
+      241 atttttcttc ttcttaactc atccttagtt gagagaggag caggaacagg atgaacagta
+      301 tatccccctc tttcttcaaa tattgctcac tctggtgcct cagtagatat agctattttt
+      361 tctttacatt tagcaggaat ttcttctatt ttaggagcta tcaattttat tactactatt
+      421 atcaatatac gatctaatgc tttaacttta gagcgaatac ctttattcgt ttgatcagtt
+      481 ctgattactg caattctact tcttctttct ttgcctgttc tagcaggggc tattactata
+      541 cttttaacag atcgaaattt taatact
+//
+
+LOCUS       MW012562                 567 bp    DNA     linear   INV 29-APR-2021
+DEFINITION  Ixodes holocyclus isolate Con_20-1_JS4774 cytochrome c oxidase
+            subunit I (COX1) gene, partial cds; mitochondrial.
+ACCESSION   MW012562
+VERSION     MW012562.1
+KEYWORDS    .
+SOURCE      mitochondrion Ixodes holocyclus (paralysis tick)
+  ORGANISM  Ixodes holocyclus
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Chelicerata; Arachnida;
+            Acari; Parasitiformes; Ixodida; Ixodoidea; Ixodidae; Ixodinae;
+            Ixodes.
+REFERENCE   1  (bases 1 to 567)
+  AUTHORS   Chandra,S., Harvey,E., Emery,D., Holmes,E.C. and Slapeta,J.
+  TITLE     Unbiased characterisation of the 'infectome' of questing ticks
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 567)
+  AUTHORS   Chandra,S.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (16-SEP-2020) Sydney School of Veterinary Science,
+            University of Sydney, McMaster Building B14, Camperdown, NSW 2006,
+            Australia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..567
+                     /organism="Ixodes holocyclus"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /isolate="Con_20-1_JS4774"
+                     /db_xref="taxon:65647"
+                     /sex="female"
+                     /geo_loc_name="Australia: Evans Head, NSW"
+                     /identified_by="S Chandra"
+     gene            <1..>567
+                     /gene="COX1"
+     CDS             <1..>567
+                     /gene="COX1"
+                     /codon_start=1
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="QNT10341.1"
+                     /translation="VGMSMSILIRTELGQPGSLIGNDQIYNVIVTAHAFIMIFFMVMP
+                     VMIGGFGNWLVPLMLGAPDMAFPRMNNLSFWLLPPSIFLLLNSSLVESGAGTGWTVYP
+                     PLSSNIAHSGASVDMAIFSLHLAGISSILGAINFITTIINMRSNALTLERMPLFVWSV
+                     LITAILLLLSLPVLAGAITMLLTDRNFNT"
+ORIGIN      
+        1 gtgggtatgt ctataagaat tttaattcga acagaattag gtcaacctgg atcattaatt
+       61 ggaaacgatc aaatttataa tgtaattgtt acagctcatg cttttattat aatttttttt
+      121 atagtcatac cagtgataat tggaggattt gggaattgat tagtaccttt aatgctagga
+      181 gctcccgata tagcttttcc tcgaataaat aatttaagat tttggttatt accaccatct
+      241 atttttcttc ttcttaactc atccttagtt gagagaggag caggaacagg atgaacagta
+      301 tatccccctc tttcttcaaa tattgctcac tctggtgcct cagtagatat agctattttt
+      361 tctttacatt tagcaggaat ttcttctatt ttaggagcta tcaattttat tactactatt
+      421 atcaatatac gatctaatgc tttaacttta gagcgaatac ctttattcgt ttgatcagtt
+      481 ctaattactg caattctact tcttctttct ttgcctgttc tagcaggggc tattactata
+      541 cttttaacag atcgaaattt taatact
+//
+
+LOCUS       MW012561                 567 bp    DNA     linear   INV 29-APR-2021
+DEFINITION  Ixodes holocyclus isolate Con_12-4_JS4787 cytochrome c oxidase
+            subunit I (COX1) gene, partial cds; mitochondrial.
+ACCESSION   MW012561
+VERSION     MW012561.1
+KEYWORDS    .
+SOURCE      mitochondrion Ixodes holocyclus (paralysis tick)
+  ORGANISM  Ixodes holocyclus
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Chelicerata; Arachnida;
+            Acari; Parasitiformes; Ixodida; Ixodoidea; Ixodidae; Ixodinae;
+            Ixodes.
+REFERENCE   1  (bases 1 to 567)
+  AUTHORS   Chandra,S., Harvey,E., Emery,D., Holmes,E.C. and Slapeta,J.
+  TITLE     Unbiased characterisation of the 'infectome' of questing ticks
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 567)
+  AUTHORS   Chandra,S.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (16-SEP-2020) Sydney School of Veterinary Science,
+            University of Sydney, McMaster Building B14, Camperdown, NSW 2006,
+            Australia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..567
+                     /organism="Ixodes holocyclus"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /isolate="Con_12-4_JS4787"
+                     /db_xref="taxon:65647"
+                     /sex="female"
+                     /geo_loc_name="Australia: Meerschaum Vale, NSW"
+                     /identified_by="S Chandra"
+     gene            <1..>567
+                     /gene="COX1"
+     CDS             <1..>567
+                     /gene="COX1"
+                     /codon_start=1
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="QNT10340.1"
+                     /translation="VGMSMSILIRTELGQPGSLIGNDQIYNVIVTAHAFIMIFFMVMP
+                     VMIGGFGNWLVPLMLGAPDMAFPRMNNLSFWLLPPSIFLLLNSSLVESGAGTGWTVYP
+                     PLSSNIAHSGASVDMAIFSLHLAGISSILGAINFITTIINMRSNALTLERMPLFVWSV
+                     LITAILLLLSLPVLAGAITMLLTDRNFNT"
+ORIGIN      
+        1 gttggtatgt ctataagaat tttaattcga acagaattag gtcaacctgg atcattaatt
+       61 ggaaacgatc aaatttataa tgtaattgtt acagctcatg cttttattat aatttttttt
+      121 atagtcatac cagtgataat tggaggattt gggaattgat tagtaccttt aatgctagga
+      181 gctcccgata tagcttttcc tcgaataaat aatttaagat tttggttatt accaccatct
+      241 atttttcttc ttcttaactc atccttagtt gagagaggag caggaacagg atgaacagtg
+      301 tatccccctc tttcttcaaa tattgctcac tctggtgcct cagtagatat agctattttt
+      361 tctttacatt tagcaggaat ttcttctatt ttaggagcta tcaattttat tactactatt
+      421 atcaatatac gatctaatgc tttaacttta gagcgaatac ctttattcgt ttgatcagtt
+      481 ctaattactg caattctact tcttctttct ttgcctgttc tagcaggggc tattactata
+      541 cttttaacag atcgaaattt taatact
+//
+
+LOCUS       MW012560                 567 bp    DNA     linear   INV 29-APR-2021
+DEFINITION  Ixodes holocyclus isolate Con_19-5_JS4773 cytochrome c oxidase
+            subunit I (COX1) gene, partial cds; mitochondrial.
+ACCESSION   MW012560
+VERSION     MW012560.1
+KEYWORDS    .
+SOURCE      mitochondrion Ixodes holocyclus (paralysis tick)
+  ORGANISM  Ixodes holocyclus
+            Eukaryota; Metazoa; Ecdysozoa; Arthropoda; Chelicerata; Arachnida;
+            Acari; Parasitiformes; Ixodida; Ixodoidea; Ixodidae; Ixodinae;
+            Ixodes.
+REFERENCE   1  (bases 1 to 567)
+  AUTHORS   Chandra,S., Harvey,E., Emery,D., Holmes,E.C. and Slapeta,J.
+  TITLE     Unbiased characterisation of the 'infectome' of questing ticks
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 567)
+  AUTHORS   Chandra,S.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (16-SEP-2020) Sydney School of Veterinary Science,
+            University of Sydney, McMaster Building B14, Camperdown, NSW 2006,
+            Australia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..567
+                     /organism="Ixodes holocyclus"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /isolate="Con_19-5_JS4773"
+                     /db_xref="taxon:65647"
+                     /sex="female"
+                     /geo_loc_name="Australia: Bangalow, NSW"
+                     /identified_by="S Chandra"
+     gene            <1..>567
+                     /gene="COX1"
+     CDS             <1..>567
+                     /gene="COX1"
+                     /codon_start=1
+                     /transl_table=5
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="QNT10339.1"
+                     /translation="VGMSMSILIRTELGQPGSLIGNDQIYNVIVTAHAFIMIFFMVMP
+                     VMIGGFGNWLVPLMLGAPDMAFPRMNNLSFWLLPPSIFLLLNSSLVESGAGTGWTVYP
+                     PLSSNIAHSGASVDMAIFSLHLAGISSILGAINFITTIINMRSNALTLERMPLFVWSV
+                     LITAILLLLSLPVLAGAITMLLTDRNFNT"
+ORIGIN      
+        1 gtgggtatgt ctataagaat tttaattcga acagaattag gtcaacctgg atcattaatt
+       61 ggaaacgatc aaatttataa tgtaattgtt acagctcatg cttttattat aatttttttt
+      121 atagtcatac cagtgataat tggaggattt gggaattgat tagtaccttt aatgctagga
+      181 gctcccgata tagcttttcc tcgaataaat aatttaagat tttggttatt accaccatct
+      241 atttttcttc ttcttaactc atccttagtt gagagaggag caggaacagg atgaacagtg
+      301 tatccccctc tttcttcaaa tattgctcac tctggtgcct cagtagatat agctattttt
+      361 tctttacatt tagcaggaat ttcttctatt ttaggagcta tcaattttat tactactatt
+      421 atcaatatac gatctaatgc tttaacttta gaacgaatac ctttattcgt ttgatcagtt
+      481 ctaattactg caattctact tcttctttct ttgcctgttc tagcaggggc tattactata
+      541 cttttaacag atcgaaattt taatact
+//
+
